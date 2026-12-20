@@ -1,27 +1,6 @@
 {
   "draws": [
     {
-      "draw": 113920,
-      "number": 7,
-      "date": "Wednesday, December 16, 2026",
-      "time": "4:00 PM",
-      "source": "cash-pop.com rendered"
-    },
-    {
-      "draw": 113921,
-      "number": 15,
-      "date": "Wednesday, December 16, 2026",
-      "time": "4:07 PM",
-      "source": "cash-pop.com rendered"
-    },
-    {
-      "draw": 113922,
-      "number": 12,
-      "date": "Wednesday, December 16, 2026",
-      "time": "4:14 PM",
-      "source": "cash-pop.com rendered"
-    },
-    {
       "draw": 113923,
       "number": 7,
       "date": "Wednesday, December 16, 2026",
@@ -4199,111 +4178,30 @@
       "date": "Saturday, December 19, 2026",
       "time": "8:47 PM",
       "source": "cash-pop.com rendered"
+    },
+    {
+      "draw": 114520,
+      "number": 7,
+      "date": "Saturday, December 19, 2026",
+      "time": "8:54 PM",
+      "source": "cash-pop.com rendered"
+    },
+    {
+      "draw": 114521,
+      "number": 7,
+      "date": "Saturday, December 19, 2026",
+      "time": "9:01 PM",
+      "source": "cash-pop.com rendered"
+    },
+    {
+      "draw": 114522,
+      "number": 4,
+      "date": "Saturday, December 19, 2026",
+      "time": "9:08 PM",
+      "source": "cash-pop.com rendered"
     }
   ],
   "history": [
-    {
-      "draw": 113980,
-      "top5": [
-        6,
-        10,
-        15,
-        14,
-        13
-      ],
-      "actual": 7,
-      "hit5": false,
-      "modelResults": {
-        "overall": true,
-        "recent24": false,
-        "recent60": true,
-        "markov1": false,
-        "lag7": false,
-        "cycle8": false,
-        "selfLearner": false,
-        "decayFrequency": false,
-        "markov2": false,
-        "gapHazard": false,
-        "sequenceTwin": true,
-        "runState": false,
-        "cycleBank": true
-      },
-      "selfLearnerExperts": {
-        "12": false,
-        "24": false,
-        "48": false,
-        "96": true
-      },
-      "type": "historical_walk_forward"
-    },
-    {
-      "draw": 113981,
-      "top5": [
-        10,
-        6,
-        15,
-        14,
-        11
-      ],
-      "actual": 11,
-      "hit5": true,
-      "modelResults": {
-        "overall": false,
-        "recent24": false,
-        "recent60": false,
-        "markov1": false,
-        "lag7": true,
-        "cycle8": false,
-        "selfLearner": false,
-        "decayFrequency": false,
-        "markov2": false,
-        "gapHazard": false,
-        "sequenceTwin": false,
-        "runState": false,
-        "cycleBank": false
-      },
-      "selfLearnerExperts": {
-        "12": false,
-        "24": false,
-        "48": false,
-        "96": false
-      },
-      "type": "historical_walk_forward"
-    },
-    {
-      "draw": 113982,
-      "top5": [
-        13,
-        6,
-        14,
-        10,
-        7
-      ],
-      "actual": 11,
-      "hit5": false,
-      "modelResults": {
-        "overall": false,
-        "recent24": true,
-        "recent60": false,
-        "markov1": false,
-        "lag7": false,
-        "cycle8": true,
-        "selfLearner": true,
-        "decayFrequency": true,
-        "markov2": false,
-        "gapHazard": false,
-        "sequenceTwin": true,
-        "runState": false,
-        "cycleBank": false
-      },
-      "selfLearnerExperts": {
-        "12": true,
-        "24": true,
-        "48": false,
-        "96": false
-      },
-      "type": "historical_walk_forward"
-    },
     {
       "draw": 113983,
       "top5": [
@@ -4341,9 +4239,9 @@
     {
       "draw": 113984,
       "top5": [
+        10,
         7,
         6,
-        10,
         4,
         11
       ],
@@ -4375,11 +4273,11 @@
     {
       "draw": 113985,
       "top5": [
-        6,
         10,
+        6,
         8,
         13,
-        7
+        11
       ],
       "actual": 13,
       "hit5": true,
@@ -4446,13 +4344,13 @@
         7,
         15,
         6,
-        11,
-        13
+        13,
+        11
       ],
       "actual": 4,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": true,
         "markov1": true,
@@ -4470,7 +4368,7 @@
         "12": false,
         "24": false,
         "48": true,
-        "96": false
+        "96": true
       },
       "type": "historical_walk_forward"
     },
@@ -4514,8 +4412,8 @@
         11,
         10,
         6,
-        4,
-        13
+        13,
+        4
       ],
       "actual": 13,
       "hit5": true,
@@ -4547,9 +4445,9 @@
       "top5": [
         6,
         13,
-        11,
         10,
-        14
+        14,
+        11
       ],
       "actual": 6,
       "hit5": true,
@@ -4580,15 +4478,15 @@
       "draw": 113991,
       "top5": [
         14,
-        13,
-        6,
         10,
-        4
+        6,
+        13,
+        7
       ],
       "actual": 14,
       "hit5": true,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": true,
         "markov1": false,
@@ -4606,7 +4504,7 @@
         "12": false,
         "24": false,
         "48": false,
-        "96": false
+        "96": true
       },
       "type": "historical_walk_forward"
     },
@@ -4617,7 +4515,7 @@
         6,
         14,
         10,
-        7
+        8
       ],
       "actual": 13,
       "hit5": true,
@@ -4787,7 +4685,7 @@
         13,
         4,
         11,
-        10
+        1
       ],
       "actual": 4,
       "hit5": true,
@@ -4852,10 +4750,10 @@
       "draw": 113999,
       "top5": [
         13,
-        4,
         10,
-        14,
-        6
+        4,
+        6,
+        14
       ],
       "actual": 5,
       "hit5": false,
@@ -4955,8 +4853,8 @@
       "top5": [
         4,
         14,
-        13,
         6,
+        13,
         5
       ],
       "actual": 13,
@@ -4988,8 +4886,8 @@
       "draw": 114003,
       "top5": [
         13,
-        14,
         6,
+        14,
         4,
         3
       ],
@@ -5091,8 +4989,8 @@
       "top5": [
         13,
         14,
-        5,
         11,
+        5,
         6
       ],
       "actual": 12,
@@ -5126,7 +5024,7 @@
         13,
         14,
         6,
-        7,
+        10,
         4
       ],
       "actual": 12,
@@ -5161,7 +5059,7 @@
         14,
         6,
         12,
-        7
+        4
       ],
       "actual": 9,
       "hit5": false,
@@ -5212,7 +5110,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -5229,7 +5127,7 @@
         7,
         10,
         14,
-        4
+        6
       ],
       "actual": 11,
       "hit5": false,
@@ -5246,7 +5144,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -5328,10 +5226,10 @@
       "draw": 114013,
       "top5": [
         13,
-        12,
         11,
-        9,
-        14
+        12,
+        14,
+        9
       ],
       "actual": 7,
       "hit5": false,
@@ -5381,7 +5279,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": true,
-        "runState": false,
+        "runState": true,
         "cycleBank": true
       },
       "selfLearnerExperts": {
@@ -5396,10 +5294,10 @@
       "draw": 114015,
       "top5": [
         13,
-        9,
         6,
-        11,
-        7
+        9,
+        7,
+        14
       ],
       "actual": 2,
       "hit5": false,
@@ -5430,10 +5328,10 @@
       "draw": 114016,
       "top5": [
         11,
-        10,
         13,
+        10,
         14,
-        7
+        9
       ],
       "actual": 4,
       "hit5": false,
@@ -5484,7 +5382,7 @@
         "gapHazard": true,
         "sequenceTwin": false,
         "runState": true,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -5567,8 +5465,8 @@
       "top5": [
         4,
         14,
-        7,
         13,
+        7,
         11
       ],
       "actual": 13,
@@ -5602,7 +5500,7 @@
         13,
         4,
         11,
-        14,
+        7,
         6
       ],
       "actual": 11,
@@ -5803,10 +5701,10 @@
     {
       "draw": 114027,
       "top5": [
-        13,
         4,
-        11,
+        13,
         10,
+        11,
         9
       ],
       "actual": 9,
@@ -5873,8 +5771,8 @@
       "top5": [
         9,
         11,
-        2,
         6,
+        2,
         13
       ],
       "actual": 11,
@@ -5908,11 +5806,11 @@
         11,
         2,
         10,
-        9,
+        4,
         13
       ],
       "actual": 9,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -6011,7 +5909,7 @@
         10,
         11,
         4,
-        2
+        13
       ],
       "actual": 4,
       "hit5": true,
@@ -6025,7 +5923,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": true,
-        "gapHazard": true,
+        "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
         "cycleBank": true
@@ -6043,8 +5941,8 @@
       "top5": [
         9,
         11,
-        4,
         14,
+        4,
         13
       ],
       "actual": 11,
@@ -6062,7 +5960,7 @@
         "gapHazard": false,
         "sequenceTwin": true,
         "runState": true,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -6093,7 +5991,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": false,
+        "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -6145,8 +6043,8 @@
       "top5": [
         9,
         11,
-        4,
         10,
+        4,
         13
       ],
       "actual": 6,
@@ -6211,8 +6109,8 @@
     {
       "draw": 114039,
       "top5": [
-        11,
         10,
+        11,
         9,
         6,
         2
@@ -6259,7 +6157,7 @@
         "recent60": false,
         "markov1": false,
         "lag7": false,
-        "cycle8": true,
+        "cycle8": false,
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
@@ -6282,8 +6180,8 @@
         11,
         10,
         4,
-        9,
-        13
+        13,
+        9
       ],
       "actual": 9,
       "hit5": true,
@@ -6313,11 +6211,11 @@
     {
       "draw": 114042,
       "top5": [
-        9,
         11,
+        9,
         10,
         4,
-        12
+        2
       ],
       "actual": 3,
       "hit5": false,
@@ -6351,7 +6249,7 @@
         9,
         8,
         11,
-        7
+        10
       ],
       "actual": 11,
       "hit5": true,
@@ -6381,8 +6279,8 @@
     {
       "draw": 114044,
       "top5": [
-        9,
         6,
+        9,
         11,
         4,
         13
@@ -6417,9 +6315,9 @@
       "top5": [
         11,
         9,
-        8,
         6,
-        4
+        4,
+        8
       ],
       "actual": 2,
       "hit5": false,
@@ -6435,7 +6333,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -6470,7 +6368,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -6484,10 +6382,10 @@
       "draw": 114047,
       "top5": [
         9,
-        7,
         11,
-        2,
-        10
+        7,
+        10,
+        2
       ],
       "actual": 13,
       "hit5": false,
@@ -6519,8 +6417,8 @@
       "top5": [
         9,
         11,
-        7,
         2,
+        7,
         13
       ],
       "actual": 7,
@@ -6552,8 +6450,8 @@
       "draw": 114049,
       "top5": [
         10,
-        7,
         13,
+        7,
         9,
         11
       ],
@@ -6587,12 +6485,12 @@
       "top5": [
         11,
         8,
-        7,
         4,
-        9
+        7,
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -6653,10 +6551,10 @@
     {
       "draw": 114052,
       "top5": [
-        13,
         11,
-        2,
+        13,
         7,
+        2,
         6
       ],
       "actual": 8,
@@ -6690,8 +6588,8 @@
         7,
         8,
         13,
-        11,
-        4
+        4,
+        11
       ],
       "actual": 14,
       "hit5": false,
@@ -6755,11 +6653,11 @@
     {
       "draw": 114055,
       "top5": [
-        7,
         4,
+        7,
         13,
-        8,
-        11
+        11,
+        8
       ],
       "actual": 12,
       "hit5": false,
@@ -6791,9 +6689,9 @@
       "top5": [
         8,
         13,
-        7,
         9,
-        6
+        6,
+        7
       ],
       "actual": 11,
       "hit5": false,
@@ -6826,8 +6724,8 @@
         13,
         11,
         4,
-        7,
-        8
+        6,
+        7
       ],
       "actual": 7,
       "hit5": true,
@@ -6866,7 +6764,7 @@
       "actual": 10,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -6893,9 +6791,9 @@
       "top5": [
         8,
         11,
-        7,
         10,
-        13
+        7,
+        4
       ],
       "actual": 15,
       "hit5": false,
@@ -6929,10 +6827,10 @@
         7,
         11,
         6,
-        8
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -6963,7 +6861,7 @@
         13,
         11,
         6,
-        3
+        2
       ],
       "actual": 7,
       "hit5": true,
@@ -6993,9 +6891,9 @@
     {
       "draw": 114062,
       "top5": [
-        7,
         10,
         13,
+        7,
         11,
         8
       ],
@@ -7064,8 +6962,8 @@
         7,
         9,
         11,
-        13,
-        10
+        10,
+        13
       ],
       "actual": 10,
       "hit5": true,
@@ -7099,7 +6997,7 @@
         13,
         7,
         11,
-        2
+        4
       ],
       "actual": 5,
       "hit5": false,
@@ -7131,8 +7029,8 @@
       "top5": [
         15,
         11,
-        7,
         10,
+        7,
         13
       ],
       "actual": 10,
@@ -7165,8 +7063,8 @@
       "top5": [
         10,
         13,
-        7,
         11,
+        7,
         4
       ],
       "actual": 8,
@@ -7198,9 +7096,9 @@
       "draw": 114068,
       "top5": [
         10,
-        7,
         13,
         8,
+        7,
         6
       ],
       "actual": 15,
@@ -7280,7 +7178,7 @@
         "markov1": true,
         "lag7": false,
         "cycle8": false,
-        "selfLearner": true,
+        "selfLearner": false,
         "decayFrequency": false,
         "markov2": true,
         "gapHazard": false,
@@ -7368,9 +7266,9 @@
       "draw": 114073,
       "top5": [
         8,
+        7,
         10,
         15,
-        7,
         13
       ],
       "actual": 13,
@@ -7387,7 +7285,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": true
       },
       "selfLearnerExperts": {
@@ -7444,7 +7342,7 @@
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -7478,7 +7376,7 @@
       "actual": 4,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -7507,7 +7405,7 @@
         13,
         8,
         11,
-        4
+        14
       ],
       "actual": 7,
       "hit5": false,
@@ -7537,8 +7435,8 @@
     {
       "draw": 114078,
       "top5": [
-        15,
         10,
+        15,
         8,
         13,
         7
@@ -7575,10 +7473,10 @@
         10,
         7,
         8,
-        1
+        4
       ],
       "actual": 1,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -7639,8 +7537,8 @@
     {
       "draw": 114081,
       "top5": [
-        15,
         7,
+        15,
         13,
         6,
         8
@@ -7673,11 +7571,11 @@
     {
       "draw": 114082,
       "top5": [
-        15,
         13,
         4,
+        15,
         7,
-        8
+        11
       ],
       "actual": 10,
       "hit5": false,
@@ -7753,7 +7651,7 @@
         "overall": false,
         "recent24": false,
         "recent60": false,
-        "markov1": true,
+        "markov1": false,
         "lag7": false,
         "cycle8": false,
         "selfLearner": false,
@@ -7775,16 +7673,16 @@
     {
       "draw": 114085,
       "top5": [
-        15,
-        7,
         13,
+        15,
         8,
+        10,
         1
       ],
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -7818,7 +7716,7 @@
       "actual": 11,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -7846,11 +7744,11 @@
         13,
         15,
         6,
-        1,
-        4
+        4,
+        10
       ],
       "actual": 1,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -7912,8 +7810,8 @@
       "draw": 114089,
       "top5": [
         15,
-        10,
         11,
+        10,
         13,
         4
       ],
@@ -7981,9 +7879,9 @@
       "top5": [
         15,
         1,
-        6,
         4,
-        12
+        6,
+        8
       ],
       "actual": 5,
       "hit5": false,
@@ -8015,8 +7913,8 @@
       "top5": [
         15,
         6,
-        5,
         13,
+        5,
         1
       ],
       "actual": 11,
@@ -8049,9 +7947,9 @@
       "top5": [
         11,
         6,
-        15,
         7,
-        5
+        15,
+        13
       ],
       "actual": 11,
       "hit5": true,
@@ -8085,7 +7983,7 @@
         6,
         15,
         1,
-        5
+        7
       ],
       "actual": 4,
       "hit5": false,
@@ -8118,8 +8016,8 @@
         11,
         13,
         4,
-        1,
-        6
+        6,
+        1
       ],
       "actual": 7,
       "hit5": false,
@@ -8136,7 +8034,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -8151,9 +8049,9 @@
       "top5": [
         11,
         6,
-        7,
+        10,
         13,
-        10
+        7
       ],
       "actual": 4,
       "hit5": false,
@@ -8221,7 +8119,7 @@
         4,
         11,
         15,
-        1
+        10
       ],
       "actual": 14,
       "hit5": false,
@@ -8255,7 +8153,7 @@
         4,
         5,
         13,
-        7
+        6
       ],
       "actual": 15,
       "hit5": false,
@@ -8289,7 +8187,7 @@
         4,
         15,
         7,
-        5
+        6
       ],
       "actual": 10,
       "hit5": false,
@@ -8356,13 +8254,13 @@
         10,
         7,
         11,
-        15,
-        4
+        4,
+        15
       ],
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -8391,7 +8289,7 @@
         10,
         6,
         7,
-        15
+        11
       ],
       "actual": 12,
       "hit5": false,
@@ -8405,7 +8303,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": false,
+        "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -8422,10 +8320,10 @@
       "draw": 114104,
       "top5": [
         6,
-        7,
         5,
         11,
-        4
+        13,
+        7
       ],
       "actual": 7,
       "hit5": true,
@@ -8433,12 +8331,12 @@
         "overall": false,
         "recent24": true,
         "recent60": true,
-        "markov1": true,
+        "markov1": false,
         "lag7": false,
         "cycle8": true,
         "selfLearner": true,
         "decayFrequency": true,
-        "markov2": true,
+        "markov2": false,
         "gapHazard": false,
         "sequenceTwin": true,
         "runState": false,
@@ -8456,8 +8354,8 @@
       "draw": 114105,
       "top5": [
         7,
-        6,
         10,
+        6,
         4,
         5
       ],
@@ -8472,7 +8370,7 @@
         "cycle8": true,
         "selfLearner": false,
         "decayFrequency": false,
-        "markov2": false,
+        "markov2": true,
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
@@ -8498,7 +8396,7 @@
       "actual": 6,
       "hit5": true,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": true,
@@ -8527,10 +8425,10 @@
         10,
         7,
         4,
-        11
+        15
       ],
       "actual": 15,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -8634,7 +8532,7 @@
       "actual": 4,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -8702,7 +8600,7 @@
       "actual": 11,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -8763,8 +8661,8 @@
       "top5": [
         10,
         4,
-        15,
         11,
+        15,
         7
       ],
       "actual": 6,
@@ -8797,9 +8695,9 @@
       "top5": [
         4,
         10,
+        11,
         6,
-        15,
-        11
+        15
       ],
       "actual": 9,
       "hit5": false,
@@ -8901,10 +8799,10 @@
         10,
         6,
         15,
-        7
+        13
       ],
       "actual": 7,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -9003,7 +8901,7 @@
         10,
         6,
         7,
-        1
+        11
       ],
       "actual": 8,
       "hit5": false,
@@ -9069,8 +8967,8 @@
       "top5": [
         4,
         7,
-        6,
         10,
+        6,
         15
       ],
       "actual": 12,
@@ -9172,8 +9070,8 @@
         1,
         10,
         4,
-        6,
-        7
+        7,
+        6
       ],
       "actual": 10,
       "hit5": true,
@@ -9203,11 +9101,11 @@
     {
       "draw": 114127,
       "top5": [
-        1,
         10,
+        1,
         4,
-        8,
-        3
+        6,
+        8
       ],
       "actual": 2,
       "hit5": false,
@@ -9241,7 +9139,7 @@
         4,
         7,
         8,
-        6
+        11
       ],
       "actual": 10,
       "hit5": true,
@@ -9272,8 +9170,8 @@
       "draw": 114129,
       "top5": [
         10,
-        2,
         4,
+        2,
         6,
         1
       ],
@@ -9309,12 +9207,12 @@
         4,
         6,
         11,
-        12
+        7
       ],
       "actual": 7,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -9343,7 +9241,7 @@
         10,
         7,
         1,
-        3
+        11
       ],
       "actual": 1,
       "hit5": true,
@@ -9394,7 +9292,7 @@
         "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -9441,11 +9339,11 @@
     {
       "draw": 114134,
       "top5": [
-        1,
         10,
+        1,
         4,
-        2,
-        11
+        11,
+        2
       ],
       "actual": 5,
       "hit5": false,
@@ -9475,8 +9373,8 @@
     {
       "draw": 114135,
       "top5": [
-        1,
         10,
+        1,
         4,
         11,
         7
@@ -9547,10 +9445,10 @@
         10,
         7,
         1,
-        5
+        6
       ],
       "actual": 5,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -9613,8 +9511,8 @@
       "top5": [
         4,
         10,
-        1,
         8,
+        1,
         11
       ],
       "actual": 12,
@@ -9646,9 +9544,9 @@
       "draw": 114140,
       "top5": [
         10,
-        1,
         4,
         8,
+        1,
         7
       ],
       "actual": 11,
@@ -9665,7 +9563,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -9680,9 +9578,9 @@
       "draw": 114141,
       "top5": [
         7,
-        11,
         10,
         4,
+        11,
         1
       ],
       "actual": 1,
@@ -9716,8 +9614,8 @@
         10,
         1,
         11,
-        5,
-        4
+        4,
+        5
       ],
       "actual": 4,
       "hit5": true,
@@ -9747,11 +9645,11 @@
     {
       "draw": 114143,
       "top5": [
-        1,
         4,
+        1,
         10,
-        12,
-        5
+        11,
+        7
       ],
       "actual": 13,
       "hit5": false,
@@ -9785,12 +9683,12 @@
         10,
         1,
         11,
-        7
+        5
       ],
       "actual": 7,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -9815,14 +9713,14 @@
     {
       "draw": 114145,
       "top5": [
-        4,
         10,
-        1,
+        4,
         8,
-        7
+        1,
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -9885,9 +9783,9 @@
       "top5": [
         4,
         11,
-        1,
-        12,
-        8
+        8,
+        7,
+        1
       ],
       "actual": 15,
       "hit5": false,
@@ -9920,11 +9818,11 @@
         13,
         8,
         4,
-        1,
-        11
+        7,
+        10
       ],
       "actual": 7,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -9952,8 +9850,8 @@
       "draw": 114149,
       "top5": [
         10,
-        7,
         4,
+        7,
         1,
         11
       ],
@@ -9972,7 +9870,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -9985,8 +9883,8 @@
     {
       "draw": 114150,
       "top5": [
-        7,
         13,
+        7,
         10,
         4,
         15
@@ -10002,7 +9900,7 @@
         "cycle8": false,
         "selfLearner": false,
         "decayFrequency": false,
-        "markov2": true,
+        "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
@@ -10053,8 +9951,8 @@
     {
       "draw": 114152,
       "top5": [
-        7,
         4,
+        7,
         13,
         10,
         11
@@ -10122,8 +10020,8 @@
       "draw": 114154,
       "top5": [
         4,
-        8,
         7,
+        8,
         15,
         10
       ],
@@ -10193,10 +10091,10 @@
         8,
         15,
         13,
-        3
+        11
       ],
       "actual": 11,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -10227,7 +10125,7 @@
         7,
         11,
         8,
-        3
+        1
       ],
       "actual": 2,
       "hit5": false,
@@ -10294,8 +10192,8 @@
         4,
         8,
         1,
-        3,
-        10
+        10,
+        3
       ],
       "actual": 9,
       "hit5": false,
@@ -10327,8 +10225,8 @@
       "top5": [
         4,
         3,
-        7,
         10,
+        7,
         11
       ],
       "actual": 9,
@@ -10362,7 +10260,7 @@
         3,
         4,
         13,
-        9,
+        10,
         8
       ],
       "actual": 5,
@@ -10395,8 +10293,8 @@
       "top5": [
         4,
         11,
+        10,
         3,
-        8,
         14
       ],
       "actual": 15,
@@ -10427,11 +10325,11 @@
     {
       "draw": 114163,
       "top5": [
-        15,
         4,
         11,
-        9,
-        12
+        15,
+        7,
+        9
       ],
       "actual": 14,
       "hit5": false,
@@ -10462,8 +10360,8 @@
       "draw": 114164,
       "top5": [
         11,
-        15,
         13,
+        15,
         8,
         4
       ],
@@ -10497,9 +10395,9 @@
       "top5": [
         13,
         8,
+        4,
         15,
-        7,
-        4
+        7
       ],
       "actual": 14,
       "hit5": false,
@@ -10532,8 +10430,8 @@
         3,
         8,
         4,
-        14,
-        9
+        9,
+        14
       ],
       "actual": 4,
       "hit5": true,
@@ -10563,8 +10461,8 @@
     {
       "draw": 114167,
       "top5": [
-        14,
         4,
+        14,
         9,
         13,
         8
@@ -10669,7 +10567,7 @@
         8,
         15,
         4,
-        3
+        11
       ],
       "actual": 12,
       "hit5": false,
@@ -10700,10 +10598,10 @@
       "draw": 114171,
       "top5": [
         12,
-        14,
         4,
-        15,
-        8
+        14,
+        8,
+        15
       ],
       "actual": 5,
       "hit5": false,
@@ -10737,7 +10635,7 @@
         4,
         11,
         15,
-        5
+        8
       ],
       "actual": 14,
       "hit5": true,
@@ -10770,8 +10668,8 @@
         14,
         4,
         8,
-        15,
-        13
+        13,
+        11
       ],
       "actual": 3,
       "hit5": false,
@@ -10836,13 +10734,13 @@
       "draw": 114175,
       "top5": [
         14,
-        12,
         4,
-        8,
+        12,
+        10,
         13
       ],
       "actual": 8,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -10873,10 +10771,10 @@
         4,
         8,
         3,
-        7
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -10903,8 +10801,8 @@
     {
       "draw": 114177,
       "top5": [
-        1,
         4,
+        1,
         14,
         10,
         5
@@ -10940,8 +10838,8 @@
         14,
         5,
         10,
-        3,
-        4
+        4,
+        3
       ],
       "actual": 10,
       "hit5": true,
@@ -10973,8 +10871,8 @@
       "top5": [
         11,
         14,
-        15,
         4,
+        15,
         12
       ],
       "actual": 2,
@@ -11008,7 +10906,7 @@
         10,
         3,
         14,
-        12,
+        4,
         11
       ],
       "actual": 11,
@@ -11041,9 +10939,9 @@
       "top5": [
         4,
         6,
-        14,
+        7,
         11,
-        10
+        14
       ],
       "actual": 11,
       "hit5": true,
@@ -11109,8 +11007,8 @@
       "top5": [
         10,
         8,
-        14,
         4,
+        14,
         13
       ],
       "actual": 5,
@@ -11142,8 +11040,8 @@
       "draw": 114184,
       "top5": [
         4,
-        14,
         10,
+        14,
         8,
         11
       ],
@@ -11184,7 +11082,7 @@
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -11213,10 +11111,10 @@
         6,
         11,
         10,
-        14
+        4
       ],
       "actual": 14,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -11243,11 +11141,11 @@
     {
       "draw": 114187,
       "top5": [
-        14,
         11,
+        14,
         8,
         6,
-        12
+        13
       ],
       "actual": 3,
       "hit5": false,
@@ -11286,7 +11184,7 @@
       "actual": 13,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -11349,7 +11247,7 @@
         13,
         4,
         5,
-        3
+        7
       ],
       "actual": 6,
       "hit5": true,
@@ -11379,11 +11277,11 @@
     {
       "draw": 114191,
       "top5": [
-        13,
         6,
+        13,
         14,
-        8,
-        10
+        10,
+        8
       ],
       "actual": 9,
       "hit5": false,
@@ -11414,8 +11312,8 @@
       "draw": 114192,
       "top5": [
         6,
-        4,
         10,
+        4,
         13,
         9
       ],
@@ -11482,10 +11380,10 @@
       "draw": 114194,
       "top5": [
         10,
-        3,
         6,
-        11,
-        4
+        3,
+        4,
+        11
       ],
       "actual": 8,
       "hit5": false,
@@ -11518,8 +11416,8 @@
         4,
         6,
         15,
-        8,
-        13
+        13,
+        8
       ],
       "actual": 10,
       "hit5": false,
@@ -11549,11 +11447,11 @@
     {
       "draw": 114196,
       "top5": [
-        13,
         4,
-        6,
+        13,
+        10,
         11,
-        8
+        6
       ],
       "actual": 5,
       "hit5": false,
@@ -11586,8 +11484,8 @@
         10,
         6,
         8,
-        11,
-        4
+        4,
+        11
       ],
       "actual": 10,
       "hit5": true,
@@ -11621,7 +11519,7 @@
         4,
         10,
         6,
-        5
+        11
       ],
       "actual": 1,
       "hit5": false,
@@ -11686,9 +11584,9 @@
       "draw": 114200,
       "top5": [
         10,
+        4,
         5,
         1,
-        4,
         6
       ],
       "actual": 4,
@@ -11825,7 +11723,7 @@
         11,
         14,
         13,
-        5
+        4
       ],
       "actual": 11,
       "hit5": true,
@@ -11875,7 +11773,7 @@
         "markov2": true,
         "gapHazard": false,
         "sequenceTwin": true,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -11923,8 +11821,8 @@
     {
       "draw": 114207,
       "top5": [
-        1,
         10,
+        1,
         4,
         13,
         11
@@ -11957,11 +11855,11 @@
     {
       "draw": 114208,
       "top5": [
-        14,
         10,
+        14,
         4,
         1,
-        7
+        5
       ],
       "actual": 11,
       "hit5": false,
@@ -11991,14 +11889,14 @@
     {
       "draw": 114209,
       "top5": [
-        10,
         11,
+        10,
         4,
         5,
-        14
+        13
       ],
       "actual": 14,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -12028,8 +11926,8 @@
         10,
         11,
         14,
-        5,
-        8
+        8,
+        5
       ],
       "actual": 8,
       "hit5": true,
@@ -12063,7 +11961,7 @@
         8,
         11,
         4,
-        5
+        10
       ],
       "actual": 15,
       "hit5": false,
@@ -12094,10 +11992,10 @@
       "draw": 114212,
       "top5": [
         8,
-        11,
         13,
-        14,
-        7
+        11,
+        7,
+        14
       ],
       "actual": 5,
       "hit5": false,
@@ -12161,8 +12059,8 @@
     {
       "draw": 114214,
       "top5": [
-        5,
         10,
+        5,
         1,
         4,
         6
@@ -12263,11 +12161,11 @@
     {
       "draw": 114217,
       "top5": [
-        1,
         10,
+        1,
         5,
-        8,
-        4
+        4,
+        8
       ],
       "actual": 7,
       "hit5": false,
@@ -12335,7 +12233,7 @@
         15,
         1,
         11,
-        8
+        4
       ],
       "actual": 9,
       "hit5": false,
@@ -12366,9 +12264,9 @@
       "draw": 114220,
       "top5": [
         11,
-        5,
-        1,
         10,
+        1,
+        5,
         8
       ],
       "actual": 4,
@@ -12399,8 +12297,8 @@
     {
       "draw": 114221,
       "top5": [
-        1,
         11,
+        1,
         8,
         7,
         4
@@ -12505,7 +12403,7 @@
         13,
         4,
         11,
-        3
+        10
       ],
       "actual": 14,
       "hit5": false,
@@ -12536,13 +12434,13 @@
       "draw": 114225,
       "top5": [
         13,
-        14,
         8,
+        14,
         4,
-        5
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -12646,7 +12544,7 @@
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -12671,11 +12569,11 @@
     {
       "draw": 114229,
       "top5": [
-        1,
         10,
+        1,
+        13,
         3,
-        7,
-        13
+        7
       ],
       "actual": 8,
       "hit5": false,
@@ -12706,8 +12604,8 @@
       "draw": 114230,
       "top5": [
         13,
-        3,
         8,
+        3,
         10,
         7
       ],
@@ -12741,8 +12639,8 @@
       "top5": [
         1,
         10,
-        13,
         8,
+        13,
         5
       ],
       "actual": 11,
@@ -12774,13 +12672,13 @@
       "draw": 114232,
       "top5": [
         1,
+        11,
         7,
         3,
-        10,
-        11
+        4
       ],
       "actual": 4,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -12808,8 +12706,8 @@
       "draw": 114233,
       "top5": [
         13,
-        4,
         8,
+        4,
         7,
         14
       ],
@@ -12843,9 +12741,9 @@
       "top5": [
         8,
         10,
+        11,
         3,
-        14,
-        11
+        14
       ],
       "actual": 15,
       "hit5": false,
@@ -12875,11 +12773,11 @@
     {
       "draw": 114235,
       "top5": [
-        15,
         7,
         4,
-        14,
-        11
+        15,
+        11,
+        14
       ],
       "actual": 2,
       "hit5": false,
@@ -12946,8 +12844,8 @@
         1,
         11,
         4,
-        8,
-        7
+        7,
+        8
       ],
       "actual": 14,
       "hit5": false,
@@ -12980,8 +12878,8 @@
         11,
         8,
         3,
-        6,
-        4
+        10,
+        6
       ],
       "actual": 12,
       "hit5": false,
@@ -13047,8 +12945,8 @@
       "top5": [
         9,
         4,
-        7,
         11,
+        7,
         14
       ],
       "actual": 4,
@@ -13114,9 +13012,9 @@
       "draw": 114242,
       "top5": [
         8,
-        12,
         11,
         10,
+        12,
         3
       ],
       "actual": 10,
@@ -13149,14 +13047,14 @@
       "top5": [
         4,
         15,
-        12,
         11,
-        2
+        12,
+        10
       ],
       "actual": 8,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": false,
@@ -13182,10 +13080,10 @@
       "draw": 114244,
       "top5": [
         11,
+        4,
         15,
         14,
-        13,
-        8
+        13
       ],
       "actual": 10,
       "hit5": false,
@@ -13215,9 +13113,9 @@
     {
       "draw": 114245,
       "top5": [
-        1,
         10,
         8,
+        1,
         4,
         11
       ],
@@ -13250,9 +13148,9 @@
       "draw": 114246,
       "top5": [
         10,
-        6,
         4,
         11,
+        6,
         12
       ],
       "actual": 1,
@@ -13285,9 +13183,9 @@
       "top5": [
         10,
         1,
-        5,
-        13,
-        4
+        4,
+        11,
+        5
       ],
       "actual": 15,
       "hit5": false,
@@ -13319,8 +13217,8 @@
       "top5": [
         4,
         11,
-        7,
         10,
+        7,
         12
       ],
       "actual": 3,
@@ -13354,8 +13252,8 @@
         4,
         10,
         5,
-        14,
-        1
+        1,
+        14
       ],
       "actual": 11,
       "hit5": false,
@@ -13420,13 +13318,13 @@
       "draw": 114251,
       "top5": [
         4,
-        12,
+        10,
+        11,
         5,
-        15,
-        11
+        7
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -13454,9 +13352,9 @@
       "draw": 114252,
       "top5": [
         11,
-        5,
-        15,
         4,
+        15,
+        5,
         10
       ],
       "actual": 15,
@@ -13488,9 +13386,9 @@
       "draw": 114253,
       "top5": [
         1,
-        12,
         14,
         13,
+        12,
         11
       ],
       "actual": 14,
@@ -13523,9 +13421,9 @@
       "top5": [
         8,
         10,
-        15,
         11,
-        3
+        15,
+        4
       ],
       "actual": 11,
       "hit5": true,
@@ -13557,9 +13455,9 @@
       "top5": [
         4,
         1,
-        2,
-        10,
-        11
+        13,
+        11,
+        14
       ],
       "actual": 6,
       "hit5": false,
@@ -13593,7 +13491,7 @@
         14,
         11,
         10,
-        7
+        8
       ],
       "actual": 5,
       "hit5": false,
@@ -13661,7 +13559,7 @@
         10,
         14,
         8,
-        15
+        4
       ],
       "actual": 6,
       "hit5": false,
@@ -13693,9 +13591,9 @@
       "top5": [
         15,
         11,
-        5,
         4,
-        14
+        5,
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -13728,8 +13626,8 @@
         4,
         11,
         10,
-        14,
-        13
+        13,
+        14
       ],
       "actual": 6,
       "hit5": false,
@@ -13761,9 +13659,9 @@
       "top5": [
         11,
         8,
-        6,
         10,
-        14
+        6,
+        4
       ],
       "actual": 9,
       "hit5": false,
@@ -13862,9 +13760,9 @@
       "draw": 114264,
       "top5": [
         11,
-        4,
-        3,
         10,
+        3,
+        4,
         13
       ],
       "actual": 4,
@@ -13896,10 +13794,10 @@
       "draw": 114265,
       "top5": [
         13,
-        5,
+        10,
         4,
-        6,
-        10
+        5,
+        6
       ],
       "actual": 7,
       "hit5": false,
@@ -13931,12 +13829,12 @@
       "top5": [
         10,
         8,
-        6,
+        4,
         9,
-        4
+        1
       ],
       "actual": 6,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -13965,9 +13863,9 @@
       "top5": [
         6,
         8,
-        9,
         4,
-        15
+        15,
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -14067,12 +13965,12 @@
       "top5": [
         11,
         6,
-        1,
-        9,
-        10
+        10,
+        4,
+        1
       ],
       "actual": 4,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -14101,12 +13999,12 @@
       "top5": [
         13,
         4,
-        1,
-        5,
-        10
+        10,
+        14,
+        5
       ],
       "actual": 14,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -14133,11 +14031,11 @@
     {
       "draw": 114272,
       "top5": [
-        4,
         10,
+        4,
         11,
         7,
-        3
+        6
       ],
       "actual": 1,
       "hit5": false,
@@ -14168,10 +14066,10 @@
       "draw": 114273,
       "top5": [
         4,
-        10,
         11,
-        5,
-        14
+        10,
+        14,
+        5
       ],
       "actual": 1,
       "hit5": false,
@@ -14201,11 +14099,11 @@
     {
       "draw": 114274,
       "top5": [
-        13,
         11,
+        13,
         10,
         6,
-        3
+        8
       ],
       "actual": 4,
       "hit5": false,
@@ -14238,8 +14136,8 @@
         14,
         13,
         4,
-        1,
-        11
+        11,
+        1
       ],
       "actual": 12,
       "hit5": false,
@@ -14337,11 +14235,11 @@
     {
       "draw": 114278,
       "top5": [
-        6,
         14,
+        6,
         4,
         1,
-        5
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -14373,8 +14271,8 @@
       "top5": [
         1,
         13,
-        6,
         4,
+        6,
         14
       ],
       "actual": 15,
@@ -14407,8 +14305,8 @@
       "top5": [
         4,
         6,
-        7,
         14,
+        7,
         1
       ],
       "actual": 5,
@@ -14441,8 +14339,8 @@
       "top5": [
         4,
         1,
-        6,
         14,
+        6,
         5
       ],
       "actual": 4,
@@ -14475,9 +14373,9 @@
       "top5": [
         6,
         14,
-        4,
         10,
-        12
+        4,
+        11
       ],
       "actual": 4,
       "hit5": true,
@@ -14575,11 +14473,11 @@
     {
       "draw": 114285,
       "top5": [
-        1,
         4,
-        3,
+        1,
         11,
-        7
+        7,
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -14612,8 +14510,8 @@
         4,
         6,
         1,
-        3,
-        15
+        10,
+        3
       ],
       "actual": 7,
       "hit5": false,
@@ -14679,8 +14577,8 @@
       "top5": [
         4,
         11,
-        7,
         6,
+        7,
         1
       ],
       "actual": 10,
@@ -14712,15 +14610,15 @@
       "draw": 114289,
       "top5": [
         4,
-        1,
         10,
-        5,
-        6
+        1,
+        6,
+        5
       ],
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -14749,7 +14647,7 @@
         10,
         4,
         8,
-        12
+        11
       ],
       "actual": 1,
       "hit5": false,
@@ -14782,8 +14680,8 @@
         1,
         4,
         11,
-        12,
-        15
+        15,
+        7
       ],
       "actual": 3,
       "hit5": false,
@@ -14881,16 +14779,16 @@
     {
       "draw": 114294,
       "top5": [
-        1,
         10,
         4,
+        1,
         11,
         6
       ],
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -14953,7 +14851,7 @@
         4,
         8,
         1,
-        3
+        10
       ],
       "actual": 12,
       "hit5": false,
@@ -14984,10 +14882,10 @@
       "draw": 114297,
       "top5": [
         1,
-        4,
         12,
-        7,
-        6
+        4,
+        6,
+        7
       ],
       "actual": 1,
       "hit5": true,
@@ -15018,8 +14916,8 @@
       "draw": 114298,
       "top5": [
         1,
-        3,
         4,
+        3,
         10,
         7
       ],
@@ -15053,9 +14951,9 @@
       "top5": [
         7,
         1,
+        4,
         12,
-        9,
-        2
+        9
       ],
       "actual": 5,
       "hit5": false,
@@ -15071,7 +14969,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -15089,7 +14987,7 @@
         1,
         15,
         11,
-        8
+        4
       ],
       "actual": 12,
       "hit5": false,
@@ -15119,8 +15017,8 @@
     {
       "draw": 114301,
       "top5": [
-        7,
         1,
+        7,
         12,
         6,
         11
@@ -15154,9 +15052,9 @@
       "draw": 114302,
       "top5": [
         14,
-        12,
         7,
         1,
+        6,
         3
       ],
       "actual": 10,
@@ -15191,7 +15089,7 @@
         1,
         7,
         10,
-        5
+        4
       ],
       "actual": 14,
       "hit5": false,
@@ -15221,11 +15119,11 @@
     {
       "draw": 114304,
       "top5": [
-        4,
         1,
+        4,
         12,
         10,
-        7
+        11
       ],
       "actual": 2,
       "hit5": false,
@@ -15257,9 +15155,9 @@
       "top5": [
         11,
         4,
-        9,
+        7,
         10,
-        7
+        9
       ],
       "actual": 8,
       "hit5": false,
@@ -15289,8 +15187,8 @@
     {
       "draw": 114306,
       "top5": [
-        15,
         10,
+        15,
         8,
         5,
         14
@@ -15298,7 +15196,7 @@
       "actual": 1,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": false,
@@ -15327,7 +15225,7 @@
         1,
         11,
         9,
-        15
+        8
       ],
       "actual": 1,
       "hit5": true,
@@ -15359,8 +15257,8 @@
       "top5": [
         1,
         4,
-        15,
         13,
+        15,
         11
       ],
       "actual": 6,
@@ -15427,9 +15325,9 @@
       "top5": [
         1,
         14,
-        6,
+        4,
         7,
-        4
+        15
       ],
       "actual": 9,
       "hit5": false,
@@ -15461,8 +15359,8 @@
       "top5": [
         1,
         9,
-        2,
         10,
+        2,
         14
       ],
       "actual": 9,
@@ -15495,8 +15393,8 @@
       "top5": [
         5,
         3,
-        8,
         4,
+        8,
         1
       ],
       "actual": 7,
@@ -15531,7 +15429,7 @@
         7,
         9,
         11,
-        14
+        4
       ],
       "actual": 5,
       "hit5": false,
@@ -15563,9 +15461,9 @@
       "top5": [
         1,
         11,
-        8,
         10,
-        9
+        8,
+        6
       ],
       "actual": 8,
       "hit5": true,
@@ -15613,7 +15511,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": false,
+        "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -15633,7 +15531,7 @@
         4,
         1,
         8,
-        14
+        11
       ],
       "actual": 1,
       "hit5": true,
@@ -15665,9 +15563,9 @@
       "top5": [
         1,
         9,
+        14,
         8,
-        7,
-        14
+        7
       ],
       "actual": 4,
       "hit5": false,
@@ -15698,10 +15596,10 @@
       "draw": 114318,
       "top5": [
         9,
-        1,
         14,
-        12,
-        7
+        1,
+        7,
+        12
       ],
       "actual": 7,
       "hit5": true,
@@ -15734,8 +15632,8 @@
         1,
         7,
         9,
-        14,
-        4
+        4,
+        14
       ],
       "actual": 11,
       "hit5": false,
@@ -15766,10 +15664,10 @@
       "draw": 114320,
       "top5": [
         4,
-        7,
+        10,
         5,
-        1,
-        10
+        11,
+        1
       ],
       "actual": 1,
       "hit5": true,
@@ -15802,8 +15700,8 @@
         1,
         4,
         7,
-        5,
-        8
+        8,
+        5
       ],
       "actual": 3,
       "hit5": false,
@@ -15834,8 +15732,8 @@
       "draw": 114322,
       "top5": [
         1,
-        8,
         14,
+        8,
         4,
         10
       ],
@@ -15870,7 +15768,7 @@
         1,
         2,
         15,
-        12,
+        4,
         8
       ],
       "actual": 2,
@@ -15905,7 +15803,7 @@
         4,
         11,
         1,
-        8
+        7
       ],
       "actual": 10,
       "hit5": false,
@@ -15936,8 +15834,8 @@
       "draw": 114325,
       "top5": [
         7,
-        1,
         4,
+        1,
         8,
         10
       ],
@@ -16004,15 +15902,15 @@
       "draw": 114327,
       "top5": [
         1,
-        2,
-        11,
         15,
-        14
+        11,
+        2,
+        10
       ],
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -16041,7 +15939,7 @@
         10,
         3,
         1,
-        7
+        6
       ],
       "actual": 1,
       "hit5": true,
@@ -16106,10 +16004,10 @@
       "draw": 114330,
       "top5": [
         6,
-        1,
         4,
+        1,
         10,
-        8
+        13
       ],
       "actual": 2,
       "hit5": false,
@@ -16142,7 +16040,7 @@
         10,
         6,
         1,
-        9,
+        11,
         4
       ],
       "actual": 12,
@@ -16175,9 +16073,9 @@
       "top5": [
         4,
         1,
-        3,
         12,
-        6
+        3,
+        11
       ],
       "actual": 2,
       "hit5": false,
@@ -16211,7 +16109,7 @@
         11,
         1,
         7,
-        12
+        8
       ],
       "actual": 9,
       "hit5": false,
@@ -16244,8 +16142,8 @@
         10,
         6,
         1,
-        9,
-        4
+        4,
+        9
       ],
       "actual": 13,
       "hit5": false,
@@ -16312,11 +16210,11 @@
         1,
         4,
         11,
-        2,
-        7
+        7,
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -16378,8 +16276,8 @@
       "draw": 114338,
       "top5": [
         1,
-        6,
         10,
+        6,
         8,
         12
       ],
@@ -16411,11 +16309,11 @@
     {
       "draw": 114339,
       "top5": [
-        2,
         1,
+        2,
         11,
         8,
-        10
+        4
       ],
       "actual": 1,
       "hit5": true,
@@ -16447,8 +16345,8 @@
       "top5": [
         10,
         11,
-        9,
         1,
+        9,
         15
       ],
       "actual": 13,
@@ -16479,8 +16377,8 @@
     {
       "draw": 114341,
       "top5": [
-        13,
         4,
+        13,
         1,
         7,
         2
@@ -16513,10 +16411,10 @@
     {
       "draw": 114342,
       "top5": [
-        2,
         10,
+        2,
+        4,
         9,
-        7,
         1
       ],
       "actual": 13,
@@ -16549,8 +16447,8 @@
       "top5": [
         2,
         10,
-        1,
         6,
+        1,
         13
       ],
       "actual": 1,
@@ -16582,9 +16480,9 @@
       "draw": 114344,
       "top5": [
         4,
+        1,
         7,
         9,
-        1,
         10
       ],
       "actual": 1,
@@ -16615,10 +16513,10 @@
     {
       "draw": 114345,
       "top5": [
-        1,
         13,
-        5,
+        1,
         4,
+        5,
         2
       ],
       "actual": 15,
@@ -16661,7 +16559,7 @@
         "overall": false,
         "recent24": false,
         "recent60": false,
-        "markov1": false,
+        "markov1": true,
         "lag7": true,
         "cycle8": false,
         "selfLearner": false,
@@ -16684,13 +16582,13 @@
       "draw": 114347,
       "top5": [
         1,
-        13,
         4,
-        2,
-        9
+        13,
+        10,
+        15
       ],
       "actual": 9,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -16719,8 +16617,8 @@
       "top5": [
         9,
         13,
-        1,
         10,
+        1,
         5
       ],
       "actual": 1,
@@ -16754,8 +16652,8 @@
         1,
         13,
         9,
-        7,
-        4
+        4,
+        7
       ],
       "actual": 14,
       "hit5": false,
@@ -16788,11 +16686,11 @@
         1,
         10,
         13,
-        9,
-        8
+        8,
+        11
       ],
       "actual": 9,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -16820,8 +16718,8 @@
       "draw": 114351,
       "top5": [
         1,
-        9,
         10,
+        9,
         13,
         5
       ],
@@ -16857,7 +16755,7 @@
         15,
         9,
         14,
-        5
+        4
       ],
       "actual": 14,
       "hit5": true,
@@ -16887,8 +16785,8 @@
     {
       "draw": 114353,
       "top5": [
-        4,
         5,
+        4,
         1,
         13,
         9
@@ -16896,7 +16794,7 @@
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -16958,8 +16856,8 @@
         1,
         5,
         9,
-        14,
-        7
+        7,
+        14
       ],
       "actual": 10,
       "hit5": false,
@@ -17025,9 +16923,9 @@
       "top5": [
         9,
         1,
-        2,
         10,
-        7
+        2,
+        5
       ],
       "actual": 13,
       "hit5": false,
@@ -17060,7 +16958,7 @@
         1,
         5,
         6,
-        9,
+        7,
         13
       ],
       "actual": 3,
@@ -17091,11 +16989,11 @@
     {
       "draw": 114359,
       "top5": [
-        13,
         14,
+        13,
         1,
         9,
-        5
+        10
       ],
       "actual": 13,
       "hit5": true,
@@ -17160,8 +17058,8 @@
       "draw": 114361,
       "top5": [
         4,
-        13,
         1,
+        13,
         15,
         7
       ],
@@ -17231,10 +17129,10 @@
         4,
         14,
         1,
-        13
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -17263,9 +17161,9 @@
       "top5": [
         13,
         9,
+        4,
         15,
-        10,
-        4
+        10
       ],
       "actual": 9,
       "hit5": true,
@@ -17299,10 +17197,10 @@
         9,
         3,
         1,
-        2
+        10
       ],
       "actual": 2,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -17333,7 +17231,7 @@
         13,
         10,
         9,
-        15
+        4
       ],
       "actual": 3,
       "hit5": false,
@@ -17367,7 +17265,7 @@
         1,
         8,
         13,
-        5
+        4
       ],
       "actual": 1,
       "hit5": true,
@@ -17397,8 +17295,8 @@
     {
       "draw": 114368,
       "top5": [
-        7,
         5,
+        7,
         10,
         1,
         4
@@ -17468,8 +17366,8 @@
         10,
         14,
         13,
-        8,
-        5
+        5,
+        8
       ],
       "actual": 2,
       "hit5": false,
@@ -17500,8 +17398,8 @@
       "draw": 114371,
       "top5": [
         9,
-        10,
         11,
+        10,
         7,
         1
       ],
@@ -17638,7 +17536,7 @@
         10,
         13,
         1,
-        5,
+        4,
         3
       ],
       "actual": 2,
@@ -17670,15 +17568,15 @@
       "draw": 114376,
       "top5": [
         10,
-        15,
         8,
+        15,
         4,
         9
       ],
       "actual": 13,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": false,
@@ -17705,8 +17603,8 @@
       "top5": [
         2,
         13,
-        10,
         5,
+        10,
         7
       ],
       "actual": 2,
@@ -17738,9 +17636,9 @@
       "draw": 114378,
       "top5": [
         10,
-        2,
         13,
         4,
+        2,
         11
       ],
       "actual": 1,
@@ -17773,8 +17671,8 @@
       "top5": [
         13,
         1,
-        2,
         10,
+        2,
         9
       ],
       "actual": 11,
@@ -17839,11 +17737,11 @@
     {
       "draw": 114381,
       "top5": [
-        5,
         14,
+        5,
         1,
-        2,
-        4
+        4,
+        2
       ],
       "actual": 13,
       "hit5": false,
@@ -17876,8 +17774,8 @@
         2,
         1,
         13,
-        9,
-        4
+        4,
+        9
       ],
       "actual": 8,
       "hit5": false,
@@ -17943,8 +17841,8 @@
       "top5": [
         2,
         1,
-        10,
         15,
+        10,
         13
       ],
       "actual": 1,
@@ -17977,9 +17875,9 @@
       "top5": [
         1,
         13,
-        10,
         11,
-        2
+        10,
+        8
       ],
       "actual": 13,
       "hit5": true,
@@ -18009,11 +17907,11 @@
     {
       "draw": 114386,
       "top5": [
-        8,
         1,
+        8,
         13,
         11,
-        10
+        4
       ],
       "actual": 3,
       "hit5": false,
@@ -18046,8 +17944,8 @@
         1,
         13,
         10,
-        2,
-        8
+        8,
+        2
       ],
       "actual": 6,
       "hit5": false,
@@ -18080,8 +17978,8 @@
         13,
         8,
         1,
-        2,
-        3
+        10,
+        2
       ],
       "actual": 1,
       "hit5": true,
@@ -18114,8 +18012,8 @@
         1,
         8,
         13,
-        2,
-        10
+        10,
+        2
       ],
       "actual": 11,
       "hit5": false,
@@ -18149,7 +18047,7 @@
         8,
         3,
         13,
-        11
+        4
       ],
       "actual": 13,
       "hit5": true,
@@ -18183,7 +18081,7 @@
         13,
         6,
         2,
-        8
+        10
       ],
       "actual": 3,
       "hit5": false,
@@ -18215,9 +18113,9 @@
       "top5": [
         13,
         1,
-        6,
-        3,
-        10
+        11,
+        10,
+        6
       ],
       "actual": 8,
       "hit5": false,
@@ -18248,8 +18146,8 @@
       "draw": 114393,
       "top5": [
         2,
-        13,
         3,
+        13,
         1,
         8
       ],
@@ -18349,11 +18247,11 @@
     {
       "draw": 114396,
       "top5": [
-        1,
         11,
+        1,
         13,
         8,
-        6
+        3
       ],
       "actual": 15,
       "hit5": false,
@@ -18367,7 +18265,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": true,
+        "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -18523,7 +18421,7 @@
         8,
         13,
         7,
-        2
+        12
       ],
       "actual": 10,
       "hit5": false,
@@ -18554,8 +18452,8 @@
       "draw": 114402,
       "top5": [
         8,
-        12,
         1,
+        12,
         10,
         13
       ],
@@ -18591,7 +18489,7 @@
         15,
         8,
         10,
-        12
+        13
       ],
       "actual": 15,
       "hit5": true,
@@ -18659,7 +18557,7 @@
         1,
         6,
         10,
-        13
+        4
       ],
       "actual": 7,
       "hit5": false,
@@ -18691,12 +18589,12 @@
       "top5": [
         6,
         1,
-        3,
         8,
-        13
+        3,
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -18725,8 +18623,8 @@
       "top5": [
         1,
         6,
-        12,
         10,
+        12,
         15
       ],
       "actual": 4,
@@ -18793,9 +18691,9 @@
       "top5": [
         4,
         1,
-        10,
+        11,
         12,
-        11
+        10
       ],
       "actual": 7,
       "hit5": false,
@@ -18825,11 +18723,11 @@
     {
       "draw": 114410,
       "top5": [
-        15,
         1,
+        15,
         4,
-        6,
-        10
+        10,
+        6
       ],
       "actual": 5,
       "hit5": false,
@@ -18863,7 +18761,7 @@
         6,
         8,
         4,
-        10
+        11
       ],
       "actual": 14,
       "hit5": false,
@@ -18897,7 +18795,7 @@
         13,
         1,
         4,
-        8
+        10
       ],
       "actual": 15,
       "hit5": false,
@@ -18929,9 +18827,9 @@
       "top5": [
         10,
         8,
-        7,
-        2,
-        13
+        13,
+        1,
+        7
       ],
       "actual": 13,
       "hit5": true,
@@ -18964,8 +18862,8 @@
         4,
         7,
         10,
-        15,
-        13
+        13,
+        15
       ],
       "actual": 6,
       "hit5": false,
@@ -18998,8 +18896,8 @@
         4,
         8,
         1,
-        14,
-        6
+        6,
+        14
       ],
       "actual": 4,
       "hit5": true,
@@ -19031,8 +18929,8 @@
       "top5": [
         7,
         4,
-        13,
         10,
+        13,
         14
       ],
       "actual": 10,
@@ -19132,8 +19030,8 @@
       "draw": 114419,
       "top5": [
         10,
-        15,
         14,
+        15,
         7,
         4
       ],
@@ -19201,9 +19099,9 @@
       "top5": [
         6,
         4,
-        11,
+        8,
         1,
-        8
+        10
       ],
       "actual": 13,
       "hit5": false,
@@ -19237,7 +19135,7 @@
         4,
         13,
         7,
-        10
+        1
       ],
       "actual": 2,
       "hit5": false,
@@ -19268,10 +19166,10 @@
       "draw": 114423,
       "top5": [
         10,
-        6,
         4,
-        1,
-        13
+        6,
+        13,
+        1
       ],
       "actual": 1,
       "hit5": true,
@@ -19302,8 +19200,8 @@
       "draw": 114424,
       "top5": [
         11,
-        6,
         4,
+        6,
         1,
         10
       ],
@@ -19370,10 +19268,10 @@
       "draw": 114426,
       "top5": [
         4,
-        6,
-        8,
         10,
-        1
+        13,
+        6,
+        8
       ],
       "actual": 12,
       "hit5": false,
@@ -19405,9 +19303,9 @@
       "top5": [
         6,
         12,
-        15,
         1,
-        10
+        10,
+        15
       ],
       "actual": 10,
       "hit5": true,
@@ -19438,8 +19336,8 @@
       "draw": 114428,
       "top5": [
         13,
-        6,
         1,
+        6,
         8,
         4
       ],
@@ -19475,7 +19373,7 @@
         2,
         15,
         8,
-        13
+        4
       ],
       "actual": 2,
       "hit5": true,
@@ -19509,10 +19407,10 @@
         1,
         12,
         4,
-        6
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -19575,8 +19473,8 @@
       "top5": [
         10,
         13,
-        8,
         4,
+        8,
         9
       ],
       "actual": 3,
@@ -19609,9 +19507,9 @@
       "top5": [
         1,
         13,
-        12,
         4,
-        7
+        12,
+        8
       ],
       "actual": 13,
       "hit5": true,
@@ -19642,8 +19540,8 @@
       "draw": 114434,
       "top5": [
         10,
-        8,
         13,
+        8,
         6,
         1
       ],
@@ -19678,7 +19576,7 @@
         6,
         8,
         7,
-        12,
+        4,
         13
       ],
       "actual": 15,
@@ -19712,11 +19610,11 @@
         13,
         6,
         2,
-        15,
-        8
+        1,
+        10
       ],
       "actual": 8,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -19746,7 +19644,7 @@
         13,
         15,
         8,
-        2,
+        4,
         1
       ],
       "actual": 14,
@@ -19778,10 +19676,10 @@
       "draw": 114438,
       "top5": [
         13,
+        10,
         7,
         3,
-        10,
-        4
+        8
       ],
       "actual": 5,
       "hit5": false,
@@ -19812,10 +19710,10 @@
       "draw": 114439,
       "top5": [
         14,
-        13,
         1,
-        8,
-        4
+        13,
+        4,
+        8
       ],
       "actual": 9,
       "hit5": false,
@@ -19882,8 +19780,8 @@
         13,
         5,
         7,
-        9,
-        4
+        3,
+        9
       ],
       "actual": 6,
       "hit5": false,
@@ -19917,7 +19815,7 @@
         9,
         15,
         6,
-        13
+        4
       ],
       "actual": 12,
       "hit5": false,
@@ -19948,10 +19846,10 @@
       "draw": 114443,
       "top5": [
         12,
-        8,
         10,
-        9,
-        6
+        8,
+        6,
+        9
       ],
       "actual": 13,
       "hit5": false,
@@ -19981,8 +19879,8 @@
     {
       "draw": 114444,
       "top5": [
-        6,
         13,
+        6,
         14,
         8,
         1
@@ -20015,11 +19913,11 @@
     {
       "draw": 114445,
       "top5": [
-        13,
         1,
+        13,
         9,
-        8,
-        4
+        4,
+        8
       ],
       "actual": 6,
       "hit5": false,
@@ -20052,8 +19950,8 @@
         9,
         6,
         13,
-        3,
-        8
+        8,
+        3
       ],
       "actual": 9,
       "hit5": true,
@@ -20118,10 +20016,10 @@
       "draw": 114448,
       "top5": [
         14,
-        6,
-        9,
         1,
-        4
+        6,
+        4,
+        10
       ],
       "actual": 13,
       "hit5": false,
@@ -20154,11 +20052,11 @@
         13,
         6,
         7,
-        5,
-        12
+        1,
+        5
       ],
       "actual": 12,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -20186,10 +20084,10 @@
       "draw": 114450,
       "top5": [
         13,
-        12,
         6,
-        8,
-        10
+        12,
+        10,
+        8
       ],
       "actual": 7,
       "hit5": false,
@@ -20197,7 +20095,7 @@
         "overall": false,
         "recent24": false,
         "recent60": false,
-        "markov1": true,
+        "markov1": false,
         "lag7": false,
         "cycle8": false,
         "selfLearner": false,
@@ -20219,11 +20117,11 @@
     {
       "draw": 114451,
       "top5": [
-        13,
         10,
+        13,
         1,
-        6,
-        12
+        5,
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -20254,8 +20152,8 @@
       "draw": 114452,
       "top5": [
         13,
-        6,
         1,
+        6,
         8,
         9
       ],
@@ -20289,9 +20187,9 @@
       "top5": [
         9,
         13,
+        4,
         6,
-        7,
-        4
+        7
       ],
       "actual": 13,
       "hit5": true,
@@ -20325,7 +20223,7 @@
         5,
         7,
         6,
-        3
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -20427,7 +20325,7 @@
         7,
         1,
         8,
-        9
+        4
       ],
       "actual": 10,
       "hit5": false,
@@ -20461,7 +20359,7 @@
         13,
         10,
         8,
-        5
+        4
       ],
       "actual": 3,
       "hit5": false,
@@ -20562,8 +20460,8 @@
         9,
         13,
         6,
-        2,
-        5
+        5,
+        1
       ],
       "actual": 12,
       "hit5": false,
@@ -20594,8 +20492,8 @@
       "draw": 114462,
       "top5": [
         10,
-        6,
         13,
+        6,
         2,
         7
       ],
@@ -20631,7 +20529,7 @@
         6,
         13,
         9,
-        12
+        4
       ],
       "actual": 2,
       "hit5": false,
@@ -20696,9 +20594,9 @@
       "draw": 114465,
       "top5": [
         10,
-        6,
-        13,
         1,
+        13,
+        6,
         3
       ],
       "actual": 11,
@@ -20765,8 +20663,8 @@
       "top5": [
         6,
         2,
-        12,
         9,
+        12,
         10
       ],
       "actual": 14,
@@ -20801,7 +20699,7 @@
         12,
         6,
         1,
-        3
+        10
       ],
       "actual": 5,
       "hit5": false,
@@ -20834,8 +20732,8 @@
         6,
         14,
         1,
-        9,
-        13
+        13,
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -20866,10 +20764,10 @@
       "draw": 114470,
       "top5": [
         13,
-        6,
         1,
+        6,
         2,
-        3
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -20902,8 +20800,8 @@
         9,
         1,
         5,
-        2,
-        13
+        13,
+        2
       ],
       "actual": 2,
       "hit5": true,
@@ -20967,11 +20865,11 @@
     {
       "draw": 114473,
       "top5": [
-        6,
         4,
+        6,
         10,
-        7,
-        13
+        13,
+        7
       ],
       "actual": 9,
       "hit5": false,
@@ -21003,8 +20901,8 @@
       "top5": [
         2,
         10,
-        6,
         13,
+        6,
         9
       ],
       "actual": 4,
@@ -21038,8 +20936,8 @@
         10,
         5,
         12,
-        9,
-        13
+        13,
+        1
       ],
       "actual": 12,
       "hit5": true,
@@ -21104,8 +21002,8 @@
       "draw": 114477,
       "top5": [
         9,
-        2,
         10,
+        2,
         13,
         6
       ],
@@ -21140,8 +21038,8 @@
         9,
         6,
         2,
-        12,
-        10
+        4,
+        12
       ],
       "actual": 15,
       "hit5": false,
@@ -21274,10 +21172,10 @@
       "draw": 114482,
       "top5": [
         10,
-        6,
-        12,
         1,
-        13
+        6,
+        13,
+        5
       ],
       "actual": 6,
       "hit5": true,
@@ -21310,8 +21208,8 @@
         9,
         12,
         6,
-        3,
-        1
+        1,
+        8
       ],
       "actual": 11,
       "hit5": false,
@@ -21328,7 +21226,7 @@
         "gapHazard": false,
         "sequenceTwin": true,
         "runState": false,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -21443,11 +21341,11 @@
     {
       "draw": 114487,
       "top5": [
-        12,
         11,
+        12,
         1,
-        6,
-        10
+        10,
+        6
       ],
       "actual": 10,
       "hit5": true,
@@ -21479,9 +21377,9 @@
       "top5": [
         4,
         6,
-        7,
         9,
-        10
+        10,
+        7
       ],
       "actual": 6,
       "hit5": true,
@@ -21548,8 +21446,8 @@
         6,
         11,
         10,
-        4,
-        13
+        13,
+        4
       ],
       "actual": 10,
       "hit5": true,
@@ -21581,8 +21479,8 @@
       "top5": [
         6,
         10,
+        4,
         15,
-        12,
         9
       ],
       "actual": 8,
@@ -21649,9 +21547,9 @@
       "top5": [
         1,
         4,
+        13,
         11,
-        6,
-        13
+        6
       ],
       "actual": 6,
       "hit5": true,
@@ -21681,11 +21579,11 @@
     {
       "draw": 114494,
       "top5": [
-        6,
         10,
+        6,
         9,
         4,
-        3
+        1
       ],
       "actual": 6,
       "hit5": true,
@@ -21751,9 +21649,9 @@
       "top5": [
         10,
         6,
-        3,
+        13,
         4,
-        13
+        1
       ],
       "actual": 6,
       "hit5": true,
@@ -21784,8 +21682,8 @@
       "draw": 114497,
       "top5": [
         6,
-        14,
         10,
+        14,
         4,
         1
       ],
@@ -21854,8 +21752,8 @@
         11,
         1,
         6,
-        12,
-        15
+        10,
+        12
       ],
       "actual": 6,
       "hit5": true,
@@ -21888,8 +21786,8 @@
         6,
         1,
         9,
-        11,
-        10
+        10,
+        11
       ],
       "actual": 10,
       "hit5": true,
@@ -21922,8 +21820,8 @@
         6,
         1,
         10,
-        14,
-        4
+        4,
+        14
       ],
       "actual": 7,
       "hit5": false,
@@ -21956,11 +21854,11 @@
         6,
         10,
         1,
-        14,
-        7
+        4,
+        13
       ],
       "actual": 7,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -21991,7 +21889,7 @@
         1,
         10,
         7,
-        5
+        14
       ],
       "actual": 3,
       "hit5": false,
@@ -22024,8 +21922,8 @@
         6,
         1,
         10,
-        7,
-        4
+        4,
+        7
       ],
       "actual": 13,
       "hit5": false,
@@ -22055,11 +21953,11 @@
     {
       "draw": 114505,
       "top5": [
-        13,
         6,
+        13,
         7,
         1,
-        14
+        10
       ],
       "actual": 8,
       "hit5": false,
@@ -22127,7 +22025,7 @@
         10,
         12,
         11,
-        15
+        1
       ],
       "actual": 14,
       "hit5": false,
@@ -22227,8 +22125,8 @@
       "top5": [
         6,
         10,
-        3,
         1,
+        3,
         11
       ],
       "actual": 2,
@@ -22294,8 +22192,8 @@
       "draw": 114512,
       "top5": [
         6,
-        8,
         10,
+        8,
         1,
         13
       ],
@@ -22327,11 +22225,11 @@
     {
       "draw": 114513,
       "top5": [
-        14,
-        12,
-        7,
         6,
-        8
+        14,
+        8,
+        12,
+        7
       ],
       "actual": 5,
       "hit5": false,
@@ -22396,10 +22294,10 @@
       "draw": 114515,
       "top5": [
         9,
-        2,
-        6,
         1,
-        12
+        6,
+        2,
+        14
       ],
       "actual": 6,
       "hit5": true,
@@ -22416,7 +22314,7 @@
         "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -22431,8 +22329,8 @@
       "top5": [
         6,
         9,
-        14,
         1,
+        14,
         7
       ],
       "actual": 1,
@@ -22467,7 +22365,7 @@
         1,
         2,
         7,
-        14
+        11
       ],
       "actual": 15,
       "hit5": false,
@@ -22499,9 +22397,9 @@
       "top5": [
         6,
         7,
-        3,
         1,
-        9
+        10,
+        13
       ],
       "actual": 14,
       "hit5": false,
@@ -22535,7 +22433,7 @@
         6,
         1,
         8,
-        2
+        10
       ],
       "actual": 5,
       "hit5": false,
@@ -22556,6 +22454,108 @@
       },
       "selfLearnerExperts": {
         "12": true,
+        "24": false,
+        "48": false,
+        "96": false
+      },
+      "type": "historical_walk_forward"
+    },
+    {
+      "draw": 114520,
+      "top5": [
+        14,
+        9,
+        1,
+        6,
+        4
+      ],
+      "actual": 7,
+      "hit5": false,
+      "modelResults": {
+        "overall": false,
+        "recent24": true,
+        "recent60": false,
+        "markov1": false,
+        "lag7": false,
+        "cycle8": true,
+        "selfLearner": true,
+        "decayFrequency": true,
+        "markov2": false,
+        "gapHazard": false,
+        "sequenceTwin": false,
+        "runState": false,
+        "cycleBank": false
+      },
+      "selfLearnerExperts": {
+        "12": false,
+        "24": true,
+        "48": true,
+        "96": false
+      },
+      "type": "historical_walk_forward"
+    },
+    {
+      "draw": 114521,
+      "top5": [
+        5,
+        7,
+        10,
+        6,
+        14
+      ],
+      "actual": 7,
+      "hit5": true,
+      "modelResults": {
+        "overall": false,
+        "recent24": true,
+        "recent60": true,
+        "markov1": false,
+        "lag7": false,
+        "cycle8": true,
+        "selfLearner": true,
+        "decayFrequency": true,
+        "markov2": false,
+        "gapHazard": false,
+        "sequenceTwin": true,
+        "runState": false,
+        "cycleBank": true
+      },
+      "selfLearnerExperts": {
+        "12": true,
+        "24": true,
+        "48": true,
+        "96": true
+      },
+      "type": "historical_walk_forward"
+    },
+    {
+      "draw": 114522,
+      "top5": [
+        6,
+        7,
+        3,
+        5,
+        10
+      ],
+      "actual": 4,
+      "hit5": false,
+      "modelResults": {
+        "overall": true,
+        "recent24": false,
+        "recent60": false,
+        "markov1": false,
+        "lag7": true,
+        "cycle8": true,
+        "selfLearner": false,
+        "decayFrequency": false,
+        "markov2": true,
+        "gapHazard": true,
+        "sequenceTwin": false,
+        "runState": false,
+        "cycleBank": true
+      },
+      "selfLearnerExperts": {
+        "12": false,
         "24": false,
         "48": false,
         "96": false
@@ -22565,108 +22565,6 @@
   ],
   "historicalHistory": [
     {
-      "draw": 113980,
-      "top5": [
-        6,
-        10,
-        15,
-        14,
-        13
-      ],
-      "actual": 7,
-      "hit5": false,
-      "modelResults": {
-        "overall": true,
-        "recent24": false,
-        "recent60": true,
-        "markov1": false,
-        "lag7": false,
-        "cycle8": false,
-        "selfLearner": false,
-        "decayFrequency": false,
-        "markov2": false,
-        "gapHazard": false,
-        "sequenceTwin": true,
-        "runState": false,
-        "cycleBank": true
-      },
-      "selfLearnerExperts": {
-        "12": false,
-        "24": false,
-        "48": false,
-        "96": true
-      },
-      "type": "historical_walk_forward"
-    },
-    {
-      "draw": 113981,
-      "top5": [
-        10,
-        6,
-        15,
-        14,
-        11
-      ],
-      "actual": 11,
-      "hit5": true,
-      "modelResults": {
-        "overall": false,
-        "recent24": false,
-        "recent60": false,
-        "markov1": false,
-        "lag7": true,
-        "cycle8": false,
-        "selfLearner": false,
-        "decayFrequency": false,
-        "markov2": false,
-        "gapHazard": false,
-        "sequenceTwin": false,
-        "runState": false,
-        "cycleBank": false
-      },
-      "selfLearnerExperts": {
-        "12": false,
-        "24": false,
-        "48": false,
-        "96": false
-      },
-      "type": "historical_walk_forward"
-    },
-    {
-      "draw": 113982,
-      "top5": [
-        13,
-        6,
-        14,
-        10,
-        7
-      ],
-      "actual": 11,
-      "hit5": false,
-      "modelResults": {
-        "overall": false,
-        "recent24": true,
-        "recent60": false,
-        "markov1": false,
-        "lag7": false,
-        "cycle8": true,
-        "selfLearner": true,
-        "decayFrequency": true,
-        "markov2": false,
-        "gapHazard": false,
-        "sequenceTwin": true,
-        "runState": false,
-        "cycleBank": false
-      },
-      "selfLearnerExperts": {
-        "12": true,
-        "24": true,
-        "48": false,
-        "96": false
-      },
-      "type": "historical_walk_forward"
-    },
-    {
       "draw": 113983,
       "top5": [
         6,
@@ -22703,9 +22601,9 @@
     {
       "draw": 113984,
       "top5": [
+        10,
         7,
         6,
-        10,
         4,
         11
       ],
@@ -22737,11 +22635,11 @@
     {
       "draw": 113985,
       "top5": [
-        6,
         10,
+        6,
         8,
         13,
-        7
+        11
       ],
       "actual": 13,
       "hit5": true,
@@ -22808,13 +22706,13 @@
         7,
         15,
         6,
-        11,
-        13
+        13,
+        11
       ],
       "actual": 4,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": true,
         "markov1": true,
@@ -22832,7 +22730,7 @@
         "12": false,
         "24": false,
         "48": true,
-        "96": false
+        "96": true
       },
       "type": "historical_walk_forward"
     },
@@ -22876,8 +22774,8 @@
         11,
         10,
         6,
-        4,
-        13
+        13,
+        4
       ],
       "actual": 13,
       "hit5": true,
@@ -22909,9 +22807,9 @@
       "top5": [
         6,
         13,
-        11,
         10,
-        14
+        14,
+        11
       ],
       "actual": 6,
       "hit5": true,
@@ -22942,15 +22840,15 @@
       "draw": 113991,
       "top5": [
         14,
-        13,
-        6,
         10,
-        4
+        6,
+        13,
+        7
       ],
       "actual": 14,
       "hit5": true,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": true,
         "markov1": false,
@@ -22968,7 +22866,7 @@
         "12": false,
         "24": false,
         "48": false,
-        "96": false
+        "96": true
       },
       "type": "historical_walk_forward"
     },
@@ -22979,7 +22877,7 @@
         6,
         14,
         10,
-        7
+        8
       ],
       "actual": 13,
       "hit5": true,
@@ -23149,7 +23047,7 @@
         13,
         4,
         11,
-        10
+        1
       ],
       "actual": 4,
       "hit5": true,
@@ -23214,10 +23112,10 @@
       "draw": 113999,
       "top5": [
         13,
-        4,
         10,
-        14,
-        6
+        4,
+        6,
+        14
       ],
       "actual": 5,
       "hit5": false,
@@ -23317,8 +23215,8 @@
       "top5": [
         4,
         14,
-        13,
         6,
+        13,
         5
       ],
       "actual": 13,
@@ -23350,8 +23248,8 @@
       "draw": 114003,
       "top5": [
         13,
-        14,
         6,
+        14,
         4,
         3
       ],
@@ -23453,8 +23351,8 @@
       "top5": [
         13,
         14,
-        5,
         11,
+        5,
         6
       ],
       "actual": 12,
@@ -23488,7 +23386,7 @@
         13,
         14,
         6,
-        7,
+        10,
         4
       ],
       "actual": 12,
@@ -23523,7 +23421,7 @@
         14,
         6,
         12,
-        7
+        4
       ],
       "actual": 9,
       "hit5": false,
@@ -23574,7 +23472,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -23591,7 +23489,7 @@
         7,
         10,
         14,
-        4
+        6
       ],
       "actual": 11,
       "hit5": false,
@@ -23608,7 +23506,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -23690,10 +23588,10 @@
       "draw": 114013,
       "top5": [
         13,
-        12,
         11,
-        9,
-        14
+        12,
+        14,
+        9
       ],
       "actual": 7,
       "hit5": false,
@@ -23743,7 +23641,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": true,
-        "runState": false,
+        "runState": true,
         "cycleBank": true
       },
       "selfLearnerExperts": {
@@ -23758,10 +23656,10 @@
       "draw": 114015,
       "top5": [
         13,
-        9,
         6,
-        11,
-        7
+        9,
+        7,
+        14
       ],
       "actual": 2,
       "hit5": false,
@@ -23792,10 +23690,10 @@
       "draw": 114016,
       "top5": [
         11,
-        10,
         13,
+        10,
         14,
-        7
+        9
       ],
       "actual": 4,
       "hit5": false,
@@ -23846,7 +23744,7 @@
         "gapHazard": true,
         "sequenceTwin": false,
         "runState": true,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -23929,8 +23827,8 @@
       "top5": [
         4,
         14,
-        7,
         13,
+        7,
         11
       ],
       "actual": 13,
@@ -23964,7 +23862,7 @@
         13,
         4,
         11,
-        14,
+        7,
         6
       ],
       "actual": 11,
@@ -24165,10 +24063,10 @@
     {
       "draw": 114027,
       "top5": [
-        13,
         4,
-        11,
+        13,
         10,
+        11,
         9
       ],
       "actual": 9,
@@ -24235,8 +24133,8 @@
       "top5": [
         9,
         11,
-        2,
         6,
+        2,
         13
       ],
       "actual": 11,
@@ -24270,11 +24168,11 @@
         11,
         2,
         10,
-        9,
+        4,
         13
       ],
       "actual": 9,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -24373,7 +24271,7 @@
         10,
         11,
         4,
-        2
+        13
       ],
       "actual": 4,
       "hit5": true,
@@ -24387,7 +24285,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": true,
-        "gapHazard": true,
+        "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
         "cycleBank": true
@@ -24405,8 +24303,8 @@
       "top5": [
         9,
         11,
-        4,
         14,
+        4,
         13
       ],
       "actual": 11,
@@ -24424,7 +24322,7 @@
         "gapHazard": false,
         "sequenceTwin": true,
         "runState": true,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -24455,7 +24353,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": false,
+        "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -24507,8 +24405,8 @@
       "top5": [
         9,
         11,
-        4,
         10,
+        4,
         13
       ],
       "actual": 6,
@@ -24573,8 +24471,8 @@
     {
       "draw": 114039,
       "top5": [
-        11,
         10,
+        11,
         9,
         6,
         2
@@ -24621,7 +24519,7 @@
         "recent60": false,
         "markov1": false,
         "lag7": false,
-        "cycle8": true,
+        "cycle8": false,
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
@@ -24644,8 +24542,8 @@
         11,
         10,
         4,
-        9,
-        13
+        13,
+        9
       ],
       "actual": 9,
       "hit5": true,
@@ -24675,11 +24573,11 @@
     {
       "draw": 114042,
       "top5": [
-        9,
         11,
+        9,
         10,
         4,
-        12
+        2
       ],
       "actual": 3,
       "hit5": false,
@@ -24713,7 +24611,7 @@
         9,
         8,
         11,
-        7
+        10
       ],
       "actual": 11,
       "hit5": true,
@@ -24743,8 +24641,8 @@
     {
       "draw": 114044,
       "top5": [
-        9,
         6,
+        9,
         11,
         4,
         13
@@ -24779,9 +24677,9 @@
       "top5": [
         11,
         9,
-        8,
         6,
-        4
+        4,
+        8
       ],
       "actual": 2,
       "hit5": false,
@@ -24797,7 +24695,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -24832,7 +24730,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -24846,10 +24744,10 @@
       "draw": 114047,
       "top5": [
         9,
-        7,
         11,
-        2,
-        10
+        7,
+        10,
+        2
       ],
       "actual": 13,
       "hit5": false,
@@ -24881,8 +24779,8 @@
       "top5": [
         9,
         11,
-        7,
         2,
+        7,
         13
       ],
       "actual": 7,
@@ -24914,8 +24812,8 @@
       "draw": 114049,
       "top5": [
         10,
-        7,
         13,
+        7,
         9,
         11
       ],
@@ -24949,12 +24847,12 @@
       "top5": [
         11,
         8,
-        7,
         4,
-        9
+        7,
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -25015,10 +24913,10 @@
     {
       "draw": 114052,
       "top5": [
-        13,
         11,
-        2,
+        13,
         7,
+        2,
         6
       ],
       "actual": 8,
@@ -25052,8 +24950,8 @@
         7,
         8,
         13,
-        11,
-        4
+        4,
+        11
       ],
       "actual": 14,
       "hit5": false,
@@ -25117,11 +25015,11 @@
     {
       "draw": 114055,
       "top5": [
-        7,
         4,
+        7,
         13,
-        8,
-        11
+        11,
+        8
       ],
       "actual": 12,
       "hit5": false,
@@ -25153,9 +25051,9 @@
       "top5": [
         8,
         13,
-        7,
         9,
-        6
+        6,
+        7
       ],
       "actual": 11,
       "hit5": false,
@@ -25188,8 +25086,8 @@
         13,
         11,
         4,
-        7,
-        8
+        6,
+        7
       ],
       "actual": 7,
       "hit5": true,
@@ -25228,7 +25126,7 @@
       "actual": 10,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -25255,9 +25153,9 @@
       "top5": [
         8,
         11,
-        7,
         10,
-        13
+        7,
+        4
       ],
       "actual": 15,
       "hit5": false,
@@ -25291,10 +25189,10 @@
         7,
         11,
         6,
-        8
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -25325,7 +25223,7 @@
         13,
         11,
         6,
-        3
+        2
       ],
       "actual": 7,
       "hit5": true,
@@ -25355,9 +25253,9 @@
     {
       "draw": 114062,
       "top5": [
-        7,
         10,
         13,
+        7,
         11,
         8
       ],
@@ -25426,8 +25324,8 @@
         7,
         9,
         11,
-        13,
-        10
+        10,
+        13
       ],
       "actual": 10,
       "hit5": true,
@@ -25461,7 +25359,7 @@
         13,
         7,
         11,
-        2
+        4
       ],
       "actual": 5,
       "hit5": false,
@@ -25493,8 +25391,8 @@
       "top5": [
         15,
         11,
-        7,
         10,
+        7,
         13
       ],
       "actual": 10,
@@ -25527,8 +25425,8 @@
       "top5": [
         10,
         13,
-        7,
         11,
+        7,
         4
       ],
       "actual": 8,
@@ -25560,9 +25458,9 @@
       "draw": 114068,
       "top5": [
         10,
-        7,
         13,
         8,
+        7,
         6
       ],
       "actual": 15,
@@ -25642,7 +25540,7 @@
         "markov1": true,
         "lag7": false,
         "cycle8": false,
-        "selfLearner": true,
+        "selfLearner": false,
         "decayFrequency": false,
         "markov2": true,
         "gapHazard": false,
@@ -25730,9 +25628,9 @@
       "draw": 114073,
       "top5": [
         8,
+        7,
         10,
         15,
-        7,
         13
       ],
       "actual": 13,
@@ -25749,7 +25647,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": true
       },
       "selfLearnerExperts": {
@@ -25806,7 +25704,7 @@
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -25840,7 +25738,7 @@
       "actual": 4,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -25869,7 +25767,7 @@
         13,
         8,
         11,
-        4
+        14
       ],
       "actual": 7,
       "hit5": false,
@@ -25899,8 +25797,8 @@
     {
       "draw": 114078,
       "top5": [
-        15,
         10,
+        15,
         8,
         13,
         7
@@ -25937,10 +25835,10 @@
         10,
         7,
         8,
-        1
+        4
       ],
       "actual": 1,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -26001,8 +25899,8 @@
     {
       "draw": 114081,
       "top5": [
-        15,
         7,
+        15,
         13,
         6,
         8
@@ -26035,11 +25933,11 @@
     {
       "draw": 114082,
       "top5": [
-        15,
         13,
         4,
+        15,
         7,
-        8
+        11
       ],
       "actual": 10,
       "hit5": false,
@@ -26115,7 +26013,7 @@
         "overall": false,
         "recent24": false,
         "recent60": false,
-        "markov1": true,
+        "markov1": false,
         "lag7": false,
         "cycle8": false,
         "selfLearner": false,
@@ -26137,16 +26035,16 @@
     {
       "draw": 114085,
       "top5": [
-        15,
-        7,
         13,
+        15,
         8,
+        10,
         1
       ],
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -26180,7 +26078,7 @@
       "actual": 11,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -26208,11 +26106,11 @@
         13,
         15,
         6,
-        1,
-        4
+        4,
+        10
       ],
       "actual": 1,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -26274,8 +26172,8 @@
       "draw": 114089,
       "top5": [
         15,
-        10,
         11,
+        10,
         13,
         4
       ],
@@ -26343,9 +26241,9 @@
       "top5": [
         15,
         1,
-        6,
         4,
-        12
+        6,
+        8
       ],
       "actual": 5,
       "hit5": false,
@@ -26377,8 +26275,8 @@
       "top5": [
         15,
         6,
-        5,
         13,
+        5,
         1
       ],
       "actual": 11,
@@ -26411,9 +26309,9 @@
       "top5": [
         11,
         6,
-        15,
         7,
-        5
+        15,
+        13
       ],
       "actual": 11,
       "hit5": true,
@@ -26447,7 +26345,7 @@
         6,
         15,
         1,
-        5
+        7
       ],
       "actual": 4,
       "hit5": false,
@@ -26480,8 +26378,8 @@
         11,
         13,
         4,
-        1,
-        6
+        6,
+        1
       ],
       "actual": 7,
       "hit5": false,
@@ -26498,7 +26396,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -26513,9 +26411,9 @@
       "top5": [
         11,
         6,
-        7,
+        10,
         13,
-        10
+        7
       ],
       "actual": 4,
       "hit5": false,
@@ -26583,7 +26481,7 @@
         4,
         11,
         15,
-        1
+        10
       ],
       "actual": 14,
       "hit5": false,
@@ -26617,7 +26515,7 @@
         4,
         5,
         13,
-        7
+        6
       ],
       "actual": 15,
       "hit5": false,
@@ -26651,7 +26549,7 @@
         4,
         15,
         7,
-        5
+        6
       ],
       "actual": 10,
       "hit5": false,
@@ -26718,13 +26616,13 @@
         10,
         7,
         11,
-        15,
-        4
+        4,
+        15
       ],
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -26753,7 +26651,7 @@
         10,
         6,
         7,
-        15
+        11
       ],
       "actual": 12,
       "hit5": false,
@@ -26767,7 +26665,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": false,
+        "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -26784,10 +26682,10 @@
       "draw": 114104,
       "top5": [
         6,
-        7,
         5,
         11,
-        4
+        13,
+        7
       ],
       "actual": 7,
       "hit5": true,
@@ -26795,12 +26693,12 @@
         "overall": false,
         "recent24": true,
         "recent60": true,
-        "markov1": true,
+        "markov1": false,
         "lag7": false,
         "cycle8": true,
         "selfLearner": true,
         "decayFrequency": true,
-        "markov2": true,
+        "markov2": false,
         "gapHazard": false,
         "sequenceTwin": true,
         "runState": false,
@@ -26818,8 +26716,8 @@
       "draw": 114105,
       "top5": [
         7,
-        6,
         10,
+        6,
         4,
         5
       ],
@@ -26834,7 +26732,7 @@
         "cycle8": true,
         "selfLearner": false,
         "decayFrequency": false,
-        "markov2": false,
+        "markov2": true,
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": true,
@@ -26860,7 +26758,7 @@
       "actual": 6,
       "hit5": true,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": true,
@@ -26889,10 +26787,10 @@
         10,
         7,
         4,
-        11
+        15
       ],
       "actual": 15,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -26996,7 +26894,7 @@
       "actual": 4,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -27064,7 +26962,7 @@
       "actual": 11,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -27125,8 +27023,8 @@
       "top5": [
         10,
         4,
-        15,
         11,
+        15,
         7
       ],
       "actual": 6,
@@ -27159,9 +27057,9 @@
       "top5": [
         4,
         10,
+        11,
         6,
-        15,
-        11
+        15
       ],
       "actual": 9,
       "hit5": false,
@@ -27263,10 +27161,10 @@
         10,
         6,
         15,
-        7
+        13
       ],
       "actual": 7,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -27365,7 +27263,7 @@
         10,
         6,
         7,
-        1
+        11
       ],
       "actual": 8,
       "hit5": false,
@@ -27431,8 +27329,8 @@
       "top5": [
         4,
         7,
-        6,
         10,
+        6,
         15
       ],
       "actual": 12,
@@ -27534,8 +27432,8 @@
         1,
         10,
         4,
-        6,
-        7
+        7,
+        6
       ],
       "actual": 10,
       "hit5": true,
@@ -27565,11 +27463,11 @@
     {
       "draw": 114127,
       "top5": [
-        1,
         10,
+        1,
         4,
-        8,
-        3
+        6,
+        8
       ],
       "actual": 2,
       "hit5": false,
@@ -27603,7 +27501,7 @@
         4,
         7,
         8,
-        6
+        11
       ],
       "actual": 10,
       "hit5": true,
@@ -27634,8 +27532,8 @@
       "draw": 114129,
       "top5": [
         10,
-        2,
         4,
+        2,
         6,
         1
       ],
@@ -27671,12 +27569,12 @@
         4,
         6,
         11,
-        12
+        7
       ],
       "actual": 7,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -27705,7 +27603,7 @@
         10,
         7,
         1,
-        3
+        11
       ],
       "actual": 1,
       "hit5": true,
@@ -27756,7 +27654,7 @@
         "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -27803,11 +27701,11 @@
     {
       "draw": 114134,
       "top5": [
-        1,
         10,
+        1,
         4,
-        2,
-        11
+        11,
+        2
       ],
       "actual": 5,
       "hit5": false,
@@ -27837,8 +27735,8 @@
     {
       "draw": 114135,
       "top5": [
-        1,
         10,
+        1,
         4,
         11,
         7
@@ -27909,10 +27807,10 @@
         10,
         7,
         1,
-        5
+        6
       ],
       "actual": 5,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -27975,8 +27873,8 @@
       "top5": [
         4,
         10,
-        1,
         8,
+        1,
         11
       ],
       "actual": 12,
@@ -28008,9 +27906,9 @@
       "draw": 114140,
       "top5": [
         10,
-        1,
         4,
         8,
+        1,
         7
       ],
       "actual": 11,
@@ -28027,7 +27925,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -28042,9 +27940,9 @@
       "draw": 114141,
       "top5": [
         7,
-        11,
         10,
         4,
+        11,
         1
       ],
       "actual": 1,
@@ -28078,8 +27976,8 @@
         10,
         1,
         11,
-        5,
-        4
+        4,
+        5
       ],
       "actual": 4,
       "hit5": true,
@@ -28109,11 +28007,11 @@
     {
       "draw": 114143,
       "top5": [
-        1,
         4,
+        1,
         10,
-        12,
-        5
+        11,
+        7
       ],
       "actual": 13,
       "hit5": false,
@@ -28147,12 +28045,12 @@
         10,
         1,
         11,
-        7
+        5
       ],
       "actual": 7,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": true,
@@ -28177,14 +28075,14 @@
     {
       "draw": 114145,
       "top5": [
-        4,
         10,
-        1,
+        4,
         8,
-        7
+        1,
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -28247,9 +28145,9 @@
       "top5": [
         4,
         11,
-        1,
-        12,
-        8
+        8,
+        7,
+        1
       ],
       "actual": 15,
       "hit5": false,
@@ -28282,11 +28180,11 @@
         13,
         8,
         4,
-        1,
-        11
+        7,
+        10
       ],
       "actual": 7,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -28314,8 +28212,8 @@
       "draw": 114149,
       "top5": [
         10,
-        7,
         4,
+        7,
         1,
         11
       ],
@@ -28334,7 +28232,7 @@
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -28347,8 +28245,8 @@
     {
       "draw": 114150,
       "top5": [
-        7,
         13,
+        7,
         10,
         4,
         15
@@ -28364,7 +28262,7 @@
         "cycle8": false,
         "selfLearner": false,
         "decayFrequency": false,
-        "markov2": true,
+        "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
@@ -28415,8 +28313,8 @@
     {
       "draw": 114152,
       "top5": [
-        7,
         4,
+        7,
         13,
         10,
         11
@@ -28484,8 +28382,8 @@
       "draw": 114154,
       "top5": [
         4,
-        8,
         7,
+        8,
         15,
         10
       ],
@@ -28555,10 +28453,10 @@
         8,
         15,
         13,
-        3
+        11
       ],
       "actual": 11,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -28589,7 +28487,7 @@
         7,
         11,
         8,
-        3
+        1
       ],
       "actual": 2,
       "hit5": false,
@@ -28656,8 +28554,8 @@
         4,
         8,
         1,
-        3,
-        10
+        10,
+        3
       ],
       "actual": 9,
       "hit5": false,
@@ -28689,8 +28587,8 @@
       "top5": [
         4,
         3,
-        7,
         10,
+        7,
         11
       ],
       "actual": 9,
@@ -28724,7 +28622,7 @@
         3,
         4,
         13,
-        9,
+        10,
         8
       ],
       "actual": 5,
@@ -28757,8 +28655,8 @@
       "top5": [
         4,
         11,
+        10,
         3,
-        8,
         14
       ],
       "actual": 15,
@@ -28789,11 +28687,11 @@
     {
       "draw": 114163,
       "top5": [
-        15,
         4,
         11,
-        9,
-        12
+        15,
+        7,
+        9
       ],
       "actual": 14,
       "hit5": false,
@@ -28824,8 +28722,8 @@
       "draw": 114164,
       "top5": [
         11,
-        15,
         13,
+        15,
         8,
         4
       ],
@@ -28859,9 +28757,9 @@
       "top5": [
         13,
         8,
+        4,
         15,
-        7,
-        4
+        7
       ],
       "actual": 14,
       "hit5": false,
@@ -28894,8 +28792,8 @@
         3,
         8,
         4,
-        14,
-        9
+        9,
+        14
       ],
       "actual": 4,
       "hit5": true,
@@ -28925,8 +28823,8 @@
     {
       "draw": 114167,
       "top5": [
-        14,
         4,
+        14,
         9,
         13,
         8
@@ -29031,7 +28929,7 @@
         8,
         15,
         4,
-        3
+        11
       ],
       "actual": 12,
       "hit5": false,
@@ -29062,10 +28960,10 @@
       "draw": 114171,
       "top5": [
         12,
-        14,
         4,
-        15,
-        8
+        14,
+        8,
+        15
       ],
       "actual": 5,
       "hit5": false,
@@ -29099,7 +28997,7 @@
         4,
         11,
         15,
-        5
+        8
       ],
       "actual": 14,
       "hit5": true,
@@ -29132,8 +29030,8 @@
         14,
         4,
         8,
-        15,
-        13
+        13,
+        11
       ],
       "actual": 3,
       "hit5": false,
@@ -29198,13 +29096,13 @@
       "draw": 114175,
       "top5": [
         14,
-        12,
         4,
-        8,
+        12,
+        10,
         13
       ],
       "actual": 8,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -29235,10 +29133,10 @@
         4,
         8,
         3,
-        7
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -29265,8 +29163,8 @@
     {
       "draw": 114177,
       "top5": [
-        1,
         4,
+        1,
         14,
         10,
         5
@@ -29302,8 +29200,8 @@
         14,
         5,
         10,
-        3,
-        4
+        4,
+        3
       ],
       "actual": 10,
       "hit5": true,
@@ -29335,8 +29233,8 @@
       "top5": [
         11,
         14,
-        15,
         4,
+        15,
         12
       ],
       "actual": 2,
@@ -29370,7 +29268,7 @@
         10,
         3,
         14,
-        12,
+        4,
         11
       ],
       "actual": 11,
@@ -29403,9 +29301,9 @@
       "top5": [
         4,
         6,
-        14,
+        7,
         11,
-        10
+        14
       ],
       "actual": 11,
       "hit5": true,
@@ -29471,8 +29369,8 @@
       "top5": [
         10,
         8,
-        14,
         4,
+        14,
         13
       ],
       "actual": 5,
@@ -29504,8 +29402,8 @@
       "draw": 114184,
       "top5": [
         4,
-        14,
         10,
+        14,
         8,
         11
       ],
@@ -29546,7 +29444,7 @@
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -29575,10 +29473,10 @@
         6,
         11,
         10,
-        14
+        4
       ],
       "actual": 14,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -29605,11 +29503,11 @@
     {
       "draw": 114187,
       "top5": [
-        14,
         11,
+        14,
         8,
         6,
-        12
+        13
       ],
       "actual": 3,
       "hit5": false,
@@ -29648,7 +29546,7 @@
       "actual": 13,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -29711,7 +29609,7 @@
         13,
         4,
         5,
-        3
+        7
       ],
       "actual": 6,
       "hit5": true,
@@ -29741,11 +29639,11 @@
     {
       "draw": 114191,
       "top5": [
-        13,
         6,
+        13,
         14,
-        8,
-        10
+        10,
+        8
       ],
       "actual": 9,
       "hit5": false,
@@ -29776,8 +29674,8 @@
       "draw": 114192,
       "top5": [
         6,
-        4,
         10,
+        4,
         13,
         9
       ],
@@ -29844,10 +29742,10 @@
       "draw": 114194,
       "top5": [
         10,
-        3,
         6,
-        11,
-        4
+        3,
+        4,
+        11
       ],
       "actual": 8,
       "hit5": false,
@@ -29880,8 +29778,8 @@
         4,
         6,
         15,
-        8,
-        13
+        13,
+        8
       ],
       "actual": 10,
       "hit5": false,
@@ -29911,11 +29809,11 @@
     {
       "draw": 114196,
       "top5": [
-        13,
         4,
-        6,
+        13,
+        10,
         11,
-        8
+        6
       ],
       "actual": 5,
       "hit5": false,
@@ -29948,8 +29846,8 @@
         10,
         6,
         8,
-        11,
-        4
+        4,
+        11
       ],
       "actual": 10,
       "hit5": true,
@@ -29983,7 +29881,7 @@
         4,
         10,
         6,
-        5
+        11
       ],
       "actual": 1,
       "hit5": false,
@@ -30048,9 +29946,9 @@
       "draw": 114200,
       "top5": [
         10,
+        4,
         5,
         1,
-        4,
         6
       ],
       "actual": 4,
@@ -30187,7 +30085,7 @@
         11,
         14,
         13,
-        5
+        4
       ],
       "actual": 11,
       "hit5": true,
@@ -30237,7 +30135,7 @@
         "markov2": true,
         "gapHazard": false,
         "sequenceTwin": true,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -30285,8 +30183,8 @@
     {
       "draw": 114207,
       "top5": [
-        1,
         10,
+        1,
         4,
         13,
         11
@@ -30319,11 +30217,11 @@
     {
       "draw": 114208,
       "top5": [
-        14,
         10,
+        14,
         4,
         1,
-        7
+        5
       ],
       "actual": 11,
       "hit5": false,
@@ -30353,14 +30251,14 @@
     {
       "draw": 114209,
       "top5": [
-        10,
         11,
+        10,
         4,
         5,
-        14
+        13
       ],
       "actual": 14,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -30390,8 +30288,8 @@
         10,
         11,
         14,
-        5,
-        8
+        8,
+        5
       ],
       "actual": 8,
       "hit5": true,
@@ -30425,7 +30323,7 @@
         8,
         11,
         4,
-        5
+        10
       ],
       "actual": 15,
       "hit5": false,
@@ -30456,10 +30354,10 @@
       "draw": 114212,
       "top5": [
         8,
-        11,
         13,
-        14,
-        7
+        11,
+        7,
+        14
       ],
       "actual": 5,
       "hit5": false,
@@ -30523,8 +30421,8 @@
     {
       "draw": 114214,
       "top5": [
-        5,
         10,
+        5,
         1,
         4,
         6
@@ -30625,11 +30523,11 @@
     {
       "draw": 114217,
       "top5": [
-        1,
         10,
+        1,
         5,
-        8,
-        4
+        4,
+        8
       ],
       "actual": 7,
       "hit5": false,
@@ -30697,7 +30595,7 @@
         15,
         1,
         11,
-        8
+        4
       ],
       "actual": 9,
       "hit5": false,
@@ -30728,9 +30626,9 @@
       "draw": 114220,
       "top5": [
         11,
-        5,
-        1,
         10,
+        1,
+        5,
         8
       ],
       "actual": 4,
@@ -30761,8 +30659,8 @@
     {
       "draw": 114221,
       "top5": [
-        1,
         11,
+        1,
         8,
         7,
         4
@@ -30867,7 +30765,7 @@
         13,
         4,
         11,
-        3
+        10
       ],
       "actual": 14,
       "hit5": false,
@@ -30898,13 +30796,13 @@
       "draw": 114225,
       "top5": [
         13,
-        14,
         8,
+        14,
         4,
-        5
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -31008,7 +30906,7 @@
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -31033,11 +30931,11 @@
     {
       "draw": 114229,
       "top5": [
-        1,
         10,
+        1,
+        13,
         3,
-        7,
-        13
+        7
       ],
       "actual": 8,
       "hit5": false,
@@ -31068,8 +30966,8 @@
       "draw": 114230,
       "top5": [
         13,
-        3,
         8,
+        3,
         10,
         7
       ],
@@ -31103,8 +31001,8 @@
       "top5": [
         1,
         10,
-        13,
         8,
+        13,
         5
       ],
       "actual": 11,
@@ -31136,13 +31034,13 @@
       "draw": 114232,
       "top5": [
         1,
+        11,
         7,
         3,
-        10,
-        11
+        4
       ],
       "actual": 4,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -31170,8 +31068,8 @@
       "draw": 114233,
       "top5": [
         13,
-        4,
         8,
+        4,
         7,
         14
       ],
@@ -31205,9 +31103,9 @@
       "top5": [
         8,
         10,
+        11,
         3,
-        14,
-        11
+        14
       ],
       "actual": 15,
       "hit5": false,
@@ -31237,11 +31135,11 @@
     {
       "draw": 114235,
       "top5": [
-        15,
         7,
         4,
-        14,
-        11
+        15,
+        11,
+        14
       ],
       "actual": 2,
       "hit5": false,
@@ -31308,8 +31206,8 @@
         1,
         11,
         4,
-        8,
-        7
+        7,
+        8
       ],
       "actual": 14,
       "hit5": false,
@@ -31342,8 +31240,8 @@
         11,
         8,
         3,
-        6,
-        4
+        10,
+        6
       ],
       "actual": 12,
       "hit5": false,
@@ -31409,8 +31307,8 @@
       "top5": [
         9,
         4,
-        7,
         11,
+        7,
         14
       ],
       "actual": 4,
@@ -31476,9 +31374,9 @@
       "draw": 114242,
       "top5": [
         8,
-        12,
         11,
         10,
+        12,
         3
       ],
       "actual": 10,
@@ -31511,14 +31409,14 @@
       "top5": [
         4,
         15,
-        12,
         11,
-        2
+        12,
+        10
       ],
       "actual": 8,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": false,
@@ -31544,10 +31442,10 @@
       "draw": 114244,
       "top5": [
         11,
+        4,
         15,
         14,
-        13,
-        8
+        13
       ],
       "actual": 10,
       "hit5": false,
@@ -31577,9 +31475,9 @@
     {
       "draw": 114245,
       "top5": [
-        1,
         10,
         8,
+        1,
         4,
         11
       ],
@@ -31612,9 +31510,9 @@
       "draw": 114246,
       "top5": [
         10,
-        6,
         4,
         11,
+        6,
         12
       ],
       "actual": 1,
@@ -31647,9 +31545,9 @@
       "top5": [
         10,
         1,
-        5,
-        13,
-        4
+        4,
+        11,
+        5
       ],
       "actual": 15,
       "hit5": false,
@@ -31681,8 +31579,8 @@
       "top5": [
         4,
         11,
-        7,
         10,
+        7,
         12
       ],
       "actual": 3,
@@ -31716,8 +31614,8 @@
         4,
         10,
         5,
-        14,
-        1
+        1,
+        14
       ],
       "actual": 11,
       "hit5": false,
@@ -31782,13 +31680,13 @@
       "draw": 114251,
       "top5": [
         4,
-        12,
+        10,
+        11,
         5,
-        15,
-        11
+        7
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -31816,9 +31714,9 @@
       "draw": 114252,
       "top5": [
         11,
-        5,
-        15,
         4,
+        15,
+        5,
         10
       ],
       "actual": 15,
@@ -31850,9 +31748,9 @@
       "draw": 114253,
       "top5": [
         1,
-        12,
         14,
         13,
+        12,
         11
       ],
       "actual": 14,
@@ -31885,9 +31783,9 @@
       "top5": [
         8,
         10,
-        15,
         11,
-        3
+        15,
+        4
       ],
       "actual": 11,
       "hit5": true,
@@ -31919,9 +31817,9 @@
       "top5": [
         4,
         1,
-        2,
-        10,
-        11
+        13,
+        11,
+        14
       ],
       "actual": 6,
       "hit5": false,
@@ -31955,7 +31853,7 @@
         14,
         11,
         10,
-        7
+        8
       ],
       "actual": 5,
       "hit5": false,
@@ -32023,7 +31921,7 @@
         10,
         14,
         8,
-        15
+        4
       ],
       "actual": 6,
       "hit5": false,
@@ -32055,9 +31953,9 @@
       "top5": [
         15,
         11,
-        5,
         4,
-        14
+        5,
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -32090,8 +31988,8 @@
         4,
         11,
         10,
-        14,
-        13
+        13,
+        14
       ],
       "actual": 6,
       "hit5": false,
@@ -32123,9 +32021,9 @@
       "top5": [
         11,
         8,
-        6,
         10,
-        14
+        6,
+        4
       ],
       "actual": 9,
       "hit5": false,
@@ -32224,9 +32122,9 @@
       "draw": 114264,
       "top5": [
         11,
-        4,
-        3,
         10,
+        3,
+        4,
         13
       ],
       "actual": 4,
@@ -32258,10 +32156,10 @@
       "draw": 114265,
       "top5": [
         13,
-        5,
+        10,
         4,
-        6,
-        10
+        5,
+        6
       ],
       "actual": 7,
       "hit5": false,
@@ -32293,12 +32191,12 @@
       "top5": [
         10,
         8,
-        6,
+        4,
         9,
-        4
+        1
       ],
       "actual": 6,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -32327,9 +32225,9 @@
       "top5": [
         6,
         8,
-        9,
         4,
-        15
+        15,
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -32429,12 +32327,12 @@
       "top5": [
         11,
         6,
-        1,
-        9,
-        10
+        10,
+        4,
+        1
       ],
       "actual": 4,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -32463,12 +32361,12 @@
       "top5": [
         13,
         4,
-        1,
-        5,
-        10
+        10,
+        14,
+        5
       ],
       "actual": 14,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -32495,11 +32393,11 @@
     {
       "draw": 114272,
       "top5": [
-        4,
         10,
+        4,
         11,
         7,
-        3
+        6
       ],
       "actual": 1,
       "hit5": false,
@@ -32530,10 +32428,10 @@
       "draw": 114273,
       "top5": [
         4,
-        10,
         11,
-        5,
-        14
+        10,
+        14,
+        5
       ],
       "actual": 1,
       "hit5": false,
@@ -32563,11 +32461,11 @@
     {
       "draw": 114274,
       "top5": [
-        13,
         11,
+        13,
         10,
         6,
-        3
+        8
       ],
       "actual": 4,
       "hit5": false,
@@ -32600,8 +32498,8 @@
         14,
         13,
         4,
-        1,
-        11
+        11,
+        1
       ],
       "actual": 12,
       "hit5": false,
@@ -32699,11 +32597,11 @@
     {
       "draw": 114278,
       "top5": [
-        6,
         14,
+        6,
         4,
         1,
-        5
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -32735,8 +32633,8 @@
       "top5": [
         1,
         13,
-        6,
         4,
+        6,
         14
       ],
       "actual": 15,
@@ -32769,8 +32667,8 @@
       "top5": [
         4,
         6,
-        7,
         14,
+        7,
         1
       ],
       "actual": 5,
@@ -32803,8 +32701,8 @@
       "top5": [
         4,
         1,
-        6,
         14,
+        6,
         5
       ],
       "actual": 4,
@@ -32837,9 +32735,9 @@
       "top5": [
         6,
         14,
-        4,
         10,
-        12
+        4,
+        11
       ],
       "actual": 4,
       "hit5": true,
@@ -32937,11 +32835,11 @@
     {
       "draw": 114285,
       "top5": [
-        1,
         4,
-        3,
+        1,
         11,
-        7
+        7,
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -32974,8 +32872,8 @@
         4,
         6,
         1,
-        3,
-        15
+        10,
+        3
       ],
       "actual": 7,
       "hit5": false,
@@ -33041,8 +32939,8 @@
       "top5": [
         4,
         11,
-        7,
         6,
+        7,
         1
       ],
       "actual": 10,
@@ -33074,15 +32972,15 @@
       "draw": 114289,
       "top5": [
         4,
-        1,
         10,
-        5,
-        6
+        1,
+        6,
+        5
       ],
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -33111,7 +33009,7 @@
         10,
         4,
         8,
-        12
+        11
       ],
       "actual": 1,
       "hit5": false,
@@ -33144,8 +33042,8 @@
         1,
         4,
         11,
-        12,
-        15
+        15,
+        7
       ],
       "actual": 3,
       "hit5": false,
@@ -33243,16 +33141,16 @@
     {
       "draw": 114294,
       "top5": [
-        1,
         10,
         4,
+        1,
         11,
         6
       ],
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": true,
         "recent60": false,
         "markov1": false,
@@ -33315,7 +33213,7 @@
         4,
         8,
         1,
-        3
+        10
       ],
       "actual": 12,
       "hit5": false,
@@ -33346,10 +33244,10 @@
       "draw": 114297,
       "top5": [
         1,
-        4,
         12,
-        7,
-        6
+        4,
+        6,
+        7
       ],
       "actual": 1,
       "hit5": true,
@@ -33380,8 +33278,8 @@
       "draw": 114298,
       "top5": [
         1,
-        3,
         4,
+        3,
         10,
         7
       ],
@@ -33415,9 +33313,9 @@
       "top5": [
         7,
         1,
+        4,
         12,
-        9,
-        2
+        9
       ],
       "actual": 5,
       "hit5": false,
@@ -33433,7 +33331,7 @@
         "markov2": false,
         "gapHazard": false,
         "sequenceTwin": false,
-        "runState": false,
+        "runState": true,
         "cycleBank": false
       },
       "selfLearnerExperts": {
@@ -33451,7 +33349,7 @@
         1,
         15,
         11,
-        8
+        4
       ],
       "actual": 12,
       "hit5": false,
@@ -33481,8 +33379,8 @@
     {
       "draw": 114301,
       "top5": [
-        7,
         1,
+        7,
         12,
         6,
         11
@@ -33516,9 +33414,9 @@
       "draw": 114302,
       "top5": [
         14,
-        12,
         7,
         1,
+        6,
         3
       ],
       "actual": 10,
@@ -33553,7 +33451,7 @@
         1,
         7,
         10,
-        5
+        4
       ],
       "actual": 14,
       "hit5": false,
@@ -33583,11 +33481,11 @@
     {
       "draw": 114304,
       "top5": [
-        4,
         1,
+        4,
         12,
         10,
-        7
+        11
       ],
       "actual": 2,
       "hit5": false,
@@ -33619,9 +33517,9 @@
       "top5": [
         11,
         4,
-        9,
+        7,
         10,
-        7
+        9
       ],
       "actual": 8,
       "hit5": false,
@@ -33651,8 +33549,8 @@
     {
       "draw": 114306,
       "top5": [
-        15,
         10,
+        15,
         8,
         5,
         14
@@ -33660,7 +33558,7 @@
       "actual": 1,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": false,
@@ -33689,7 +33587,7 @@
         1,
         11,
         9,
-        15
+        8
       ],
       "actual": 1,
       "hit5": true,
@@ -33721,8 +33619,8 @@
       "top5": [
         1,
         4,
-        15,
         13,
+        15,
         11
       ],
       "actual": 6,
@@ -33789,9 +33687,9 @@
       "top5": [
         1,
         14,
-        6,
+        4,
         7,
-        4
+        15
       ],
       "actual": 9,
       "hit5": false,
@@ -33823,8 +33721,8 @@
       "top5": [
         1,
         9,
-        2,
         10,
+        2,
         14
       ],
       "actual": 9,
@@ -33857,8 +33755,8 @@
       "top5": [
         5,
         3,
-        8,
         4,
+        8,
         1
       ],
       "actual": 7,
@@ -33893,7 +33791,7 @@
         7,
         9,
         11,
-        14
+        4
       ],
       "actual": 5,
       "hit5": false,
@@ -33925,9 +33823,9 @@
       "top5": [
         1,
         11,
-        8,
         10,
-        9
+        8,
+        6
       ],
       "actual": 8,
       "hit5": true,
@@ -33975,7 +33873,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": false,
+        "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -33995,7 +33893,7 @@
         4,
         1,
         8,
-        14
+        11
       ],
       "actual": 1,
       "hit5": true,
@@ -34027,9 +33925,9 @@
       "top5": [
         1,
         9,
+        14,
         8,
-        7,
-        14
+        7
       ],
       "actual": 4,
       "hit5": false,
@@ -34060,10 +33958,10 @@
       "draw": 114318,
       "top5": [
         9,
-        1,
         14,
-        12,
-        7
+        1,
+        7,
+        12
       ],
       "actual": 7,
       "hit5": true,
@@ -34096,8 +33994,8 @@
         1,
         7,
         9,
-        14,
-        4
+        4,
+        14
       ],
       "actual": 11,
       "hit5": false,
@@ -34128,10 +34026,10 @@
       "draw": 114320,
       "top5": [
         4,
-        7,
+        10,
         5,
-        1,
-        10
+        11,
+        1
       ],
       "actual": 1,
       "hit5": true,
@@ -34164,8 +34062,8 @@
         1,
         4,
         7,
-        5,
-        8
+        8,
+        5
       ],
       "actual": 3,
       "hit5": false,
@@ -34196,8 +34094,8 @@
       "draw": 114322,
       "top5": [
         1,
-        8,
         14,
+        8,
         4,
         10
       ],
@@ -34232,7 +34130,7 @@
         1,
         2,
         15,
-        12,
+        4,
         8
       ],
       "actual": 2,
@@ -34267,7 +34165,7 @@
         4,
         11,
         1,
-        8
+        7
       ],
       "actual": 10,
       "hit5": false,
@@ -34298,8 +34196,8 @@
       "draw": 114325,
       "top5": [
         7,
-        1,
         4,
+        1,
         8,
         10
       ],
@@ -34366,15 +34264,15 @@
       "draw": 114327,
       "top5": [
         1,
-        2,
-        11,
         15,
-        14
+        11,
+        2,
+        10
       ],
       "actual": 6,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -34403,7 +34301,7 @@
         10,
         3,
         1,
-        7
+        6
       ],
       "actual": 1,
       "hit5": true,
@@ -34468,10 +34366,10 @@
       "draw": 114330,
       "top5": [
         6,
-        1,
         4,
+        1,
         10,
-        8
+        13
       ],
       "actual": 2,
       "hit5": false,
@@ -34504,7 +34402,7 @@
         10,
         6,
         1,
-        9,
+        11,
         4
       ],
       "actual": 12,
@@ -34537,9 +34435,9 @@
       "top5": [
         4,
         1,
-        3,
         12,
-        6
+        3,
+        11
       ],
       "actual": 2,
       "hit5": false,
@@ -34573,7 +34471,7 @@
         11,
         1,
         7,
-        12
+        8
       ],
       "actual": 9,
       "hit5": false,
@@ -34606,8 +34504,8 @@
         10,
         6,
         1,
-        9,
-        4
+        4,
+        9
       ],
       "actual": 13,
       "hit5": false,
@@ -34674,11 +34572,11 @@
         1,
         4,
         11,
-        2,
-        7
+        7,
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -34740,8 +34638,8 @@
       "draw": 114338,
       "top5": [
         1,
-        6,
         10,
+        6,
         8,
         12
       ],
@@ -34773,11 +34671,11 @@
     {
       "draw": 114339,
       "top5": [
-        2,
         1,
+        2,
         11,
         8,
-        10
+        4
       ],
       "actual": 1,
       "hit5": true,
@@ -34809,8 +34707,8 @@
       "top5": [
         10,
         11,
-        9,
         1,
+        9,
         15
       ],
       "actual": 13,
@@ -34841,8 +34739,8 @@
     {
       "draw": 114341,
       "top5": [
-        13,
         4,
+        13,
         1,
         7,
         2
@@ -34875,10 +34773,10 @@
     {
       "draw": 114342,
       "top5": [
-        2,
         10,
+        2,
+        4,
         9,
-        7,
         1
       ],
       "actual": 13,
@@ -34911,8 +34809,8 @@
       "top5": [
         2,
         10,
-        1,
         6,
+        1,
         13
       ],
       "actual": 1,
@@ -34944,9 +34842,9 @@
       "draw": 114344,
       "top5": [
         4,
+        1,
         7,
         9,
-        1,
         10
       ],
       "actual": 1,
@@ -34977,10 +34875,10 @@
     {
       "draw": 114345,
       "top5": [
-        1,
         13,
-        5,
+        1,
         4,
+        5,
         2
       ],
       "actual": 15,
@@ -35023,7 +34921,7 @@
         "overall": false,
         "recent24": false,
         "recent60": false,
-        "markov1": false,
+        "markov1": true,
         "lag7": true,
         "cycle8": false,
         "selfLearner": false,
@@ -35046,13 +34944,13 @@
       "draw": 114347,
       "top5": [
         1,
-        13,
         4,
-        2,
-        9
+        13,
+        10,
+        15
       ],
       "actual": 9,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -35081,8 +34979,8 @@
       "top5": [
         9,
         13,
-        1,
         10,
+        1,
         5
       ],
       "actual": 1,
@@ -35116,8 +35014,8 @@
         1,
         13,
         9,
-        7,
-        4
+        4,
+        7
       ],
       "actual": 14,
       "hit5": false,
@@ -35150,11 +35048,11 @@
         1,
         10,
         13,
-        9,
-        8
+        8,
+        11
       ],
       "actual": 9,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -35182,8 +35080,8 @@
       "draw": 114351,
       "top5": [
         1,
-        9,
         10,
+        9,
         13,
         5
       ],
@@ -35219,7 +35117,7 @@
         15,
         9,
         14,
-        5
+        4
       ],
       "actual": 14,
       "hit5": true,
@@ -35249,8 +35147,8 @@
     {
       "draw": 114353,
       "top5": [
-        4,
         5,
+        4,
         1,
         13,
         9
@@ -35258,7 +35156,7 @@
       "actual": 7,
       "hit5": false,
       "modelResults": {
-        "overall": true,
+        "overall": false,
         "recent24": false,
         "recent60": false,
         "markov1": false,
@@ -35320,8 +35218,8 @@
         1,
         5,
         9,
-        14,
-        7
+        7,
+        14
       ],
       "actual": 10,
       "hit5": false,
@@ -35387,9 +35285,9 @@
       "top5": [
         9,
         1,
-        2,
         10,
-        7
+        2,
+        5
       ],
       "actual": 13,
       "hit5": false,
@@ -35422,7 +35320,7 @@
         1,
         5,
         6,
-        9,
+        7,
         13
       ],
       "actual": 3,
@@ -35453,11 +35351,11 @@
     {
       "draw": 114359,
       "top5": [
-        13,
         14,
+        13,
         1,
         9,
-        5
+        10
       ],
       "actual": 13,
       "hit5": true,
@@ -35522,8 +35420,8 @@
       "draw": 114361,
       "top5": [
         4,
-        13,
         1,
+        13,
         15,
         7
       ],
@@ -35593,10 +35491,10 @@
         4,
         14,
         1,
-        13
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -35625,9 +35523,9 @@
       "top5": [
         13,
         9,
+        4,
         15,
-        10,
-        4
+        10
       ],
       "actual": 9,
       "hit5": true,
@@ -35661,10 +35559,10 @@
         9,
         3,
         1,
-        2
+        10
       ],
       "actual": 2,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -35695,7 +35593,7 @@
         13,
         10,
         9,
-        15
+        4
       ],
       "actual": 3,
       "hit5": false,
@@ -35729,7 +35627,7 @@
         1,
         8,
         13,
-        5
+        4
       ],
       "actual": 1,
       "hit5": true,
@@ -35759,8 +35657,8 @@
     {
       "draw": 114368,
       "top5": [
-        7,
         5,
+        7,
         10,
         1,
         4
@@ -35830,8 +35728,8 @@
         10,
         14,
         13,
-        8,
-        5
+        5,
+        8
       ],
       "actual": 2,
       "hit5": false,
@@ -35862,8 +35760,8 @@
       "draw": 114371,
       "top5": [
         9,
-        10,
         11,
+        10,
         7,
         1
       ],
@@ -36000,7 +35898,7 @@
         10,
         13,
         1,
-        5,
+        4,
         3
       ],
       "actual": 2,
@@ -36032,15 +35930,15 @@
       "draw": 114376,
       "top5": [
         10,
-        15,
         8,
+        15,
         4,
         9
       ],
       "actual": 13,
       "hit5": false,
       "modelResults": {
-        "overall": false,
+        "overall": true,
         "recent24": true,
         "recent60": true,
         "markov1": false,
@@ -36067,8 +35965,8 @@
       "top5": [
         2,
         13,
-        10,
         5,
+        10,
         7
       ],
       "actual": 2,
@@ -36100,9 +35998,9 @@
       "draw": 114378,
       "top5": [
         10,
-        2,
         13,
         4,
+        2,
         11
       ],
       "actual": 1,
@@ -36135,8 +36033,8 @@
       "top5": [
         13,
         1,
-        2,
         10,
+        2,
         9
       ],
       "actual": 11,
@@ -36201,11 +36099,11 @@
     {
       "draw": 114381,
       "top5": [
-        5,
         14,
+        5,
         1,
-        2,
-        4
+        4,
+        2
       ],
       "actual": 13,
       "hit5": false,
@@ -36238,8 +36136,8 @@
         2,
         1,
         13,
-        9,
-        4
+        4,
+        9
       ],
       "actual": 8,
       "hit5": false,
@@ -36305,8 +36203,8 @@
       "top5": [
         2,
         1,
-        10,
         15,
+        10,
         13
       ],
       "actual": 1,
@@ -36339,9 +36237,9 @@
       "top5": [
         1,
         13,
-        10,
         11,
-        2
+        10,
+        8
       ],
       "actual": 13,
       "hit5": true,
@@ -36371,11 +36269,11 @@
     {
       "draw": 114386,
       "top5": [
-        8,
         1,
+        8,
         13,
         11,
-        10
+        4
       ],
       "actual": 3,
       "hit5": false,
@@ -36408,8 +36306,8 @@
         1,
         13,
         10,
-        2,
-        8
+        8,
+        2
       ],
       "actual": 6,
       "hit5": false,
@@ -36442,8 +36340,8 @@
         13,
         8,
         1,
-        2,
-        3
+        10,
+        2
       ],
       "actual": 1,
       "hit5": true,
@@ -36476,8 +36374,8 @@
         1,
         8,
         13,
-        2,
-        10
+        10,
+        2
       ],
       "actual": 11,
       "hit5": false,
@@ -36511,7 +36409,7 @@
         8,
         3,
         13,
-        11
+        4
       ],
       "actual": 13,
       "hit5": true,
@@ -36545,7 +36443,7 @@
         13,
         6,
         2,
-        8
+        10
       ],
       "actual": 3,
       "hit5": false,
@@ -36577,9 +36475,9 @@
       "top5": [
         13,
         1,
-        6,
-        3,
-        10
+        11,
+        10,
+        6
       ],
       "actual": 8,
       "hit5": false,
@@ -36610,8 +36508,8 @@
       "draw": 114393,
       "top5": [
         2,
-        13,
         3,
+        13,
         1,
         8
       ],
@@ -36711,11 +36609,11 @@
     {
       "draw": 114396,
       "top5": [
-        1,
         11,
+        1,
         13,
         8,
-        6
+        3
       ],
       "actual": 15,
       "hit5": false,
@@ -36729,7 +36627,7 @@
         "selfLearner": false,
         "decayFrequency": false,
         "markov2": false,
-        "gapHazard": true,
+        "gapHazard": false,
         "sequenceTwin": false,
         "runState": false,
         "cycleBank": false
@@ -36885,7 +36783,7 @@
         8,
         13,
         7,
-        2
+        12
       ],
       "actual": 10,
       "hit5": false,
@@ -36916,8 +36814,8 @@
       "draw": 114402,
       "top5": [
         8,
-        12,
         1,
+        12,
         10,
         13
       ],
@@ -36953,7 +36851,7 @@
         15,
         8,
         10,
-        12
+        13
       ],
       "actual": 15,
       "hit5": true,
@@ -37021,7 +36919,7 @@
         1,
         6,
         10,
-        13
+        4
       ],
       "actual": 7,
       "hit5": false,
@@ -37053,12 +36951,12 @@
       "top5": [
         6,
         1,
-        3,
         8,
-        13
+        3,
+        10
       ],
       "actual": 10,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -37087,8 +36985,8 @@
       "top5": [
         1,
         6,
-        12,
         10,
+        12,
         15
       ],
       "actual": 4,
@@ -37155,9 +37053,9 @@
       "top5": [
         4,
         1,
-        10,
+        11,
         12,
-        11
+        10
       ],
       "actual": 7,
       "hit5": false,
@@ -37187,11 +37085,11 @@
     {
       "draw": 114410,
       "top5": [
-        15,
         1,
+        15,
         4,
-        6,
-        10
+        10,
+        6
       ],
       "actual": 5,
       "hit5": false,
@@ -37225,7 +37123,7 @@
         6,
         8,
         4,
-        10
+        11
       ],
       "actual": 14,
       "hit5": false,
@@ -37259,7 +37157,7 @@
         13,
         1,
         4,
-        8
+        10
       ],
       "actual": 15,
       "hit5": false,
@@ -37291,9 +37189,9 @@
       "top5": [
         10,
         8,
-        7,
-        2,
-        13
+        13,
+        1,
+        7
       ],
       "actual": 13,
       "hit5": true,
@@ -37326,8 +37224,8 @@
         4,
         7,
         10,
-        15,
-        13
+        13,
+        15
       ],
       "actual": 6,
       "hit5": false,
@@ -37360,8 +37258,8 @@
         4,
         8,
         1,
-        14,
-        6
+        6,
+        14
       ],
       "actual": 4,
       "hit5": true,
@@ -37393,8 +37291,8 @@
       "top5": [
         7,
         4,
-        13,
         10,
+        13,
         14
       ],
       "actual": 10,
@@ -37494,8 +37392,8 @@
       "draw": 114419,
       "top5": [
         10,
-        15,
         14,
+        15,
         7,
         4
       ],
@@ -37563,9 +37461,9 @@
       "top5": [
         6,
         4,
-        11,
+        8,
         1,
-        8
+        10
       ],
       "actual": 13,
       "hit5": false,
@@ -37599,7 +37497,7 @@
         4,
         13,
         7,
-        10
+        1
       ],
       "actual": 2,
       "hit5": false,
@@ -37630,10 +37528,10 @@
       "draw": 114423,
       "top5": [
         10,
-        6,
         4,
-        1,
-        13
+        6,
+        13,
+        1
       ],
       "actual": 1,
       "hit5": true,
@@ -37664,8 +37562,8 @@
       "draw": 114424,
       "top5": [
         11,
-        6,
         4,
+        6,
         1,
         10
       ],
@@ -37732,10 +37630,10 @@
       "draw": 114426,
       "top5": [
         4,
-        6,
-        8,
         10,
-        1
+        13,
+        6,
+        8
       ],
       "actual": 12,
       "hit5": false,
@@ -37767,9 +37665,9 @@
       "top5": [
         6,
         12,
-        15,
         1,
-        10
+        10,
+        15
       ],
       "actual": 10,
       "hit5": true,
@@ -37800,8 +37698,8 @@
       "draw": 114428,
       "top5": [
         13,
-        6,
         1,
+        6,
         8,
         4
       ],
@@ -37837,7 +37735,7 @@
         2,
         15,
         8,
-        13
+        4
       ],
       "actual": 2,
       "hit5": true,
@@ -37871,10 +37769,10 @@
         1,
         12,
         4,
-        6
+        13
       ],
       "actual": 13,
-      "hit5": false,
+      "hit5": true,
       "modelResults": {
         "overall": true,
         "recent24": false,
@@ -37937,8 +37835,8 @@
       "top5": [
         10,
         13,
-        8,
         4,
+        8,
         9
       ],
       "actual": 3,
@@ -37971,9 +37869,9 @@
       "top5": [
         1,
         13,
-        12,
         4,
-        7
+        12,
+        8
       ],
       "actual": 13,
       "hit5": true,
@@ -38004,8 +37902,8 @@
       "draw": 114434,
       "top5": [
         10,
-        8,
         13,
+        8,
         6,
         1
       ],
@@ -38040,7 +37938,7 @@
         6,
         8,
         7,
-        12,
+        4,
         13
       ],
       "actual": 15,
@@ -38074,11 +37972,11 @@
         13,
         6,
         2,
-        15,
-        8
+        1,
+        10
       ],
       "actual": 8,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": true,
         "recent24": true,
@@ -38108,7 +38006,7 @@
         13,
         15,
         8,
-        2,
+        4,
         1
       ],
       "actual": 14,
@@ -38140,10 +38038,10 @@
       "draw": 114438,
       "top5": [
         13,
+        10,
         7,
         3,
-        10,
-        4
+        8
       ],
       "actual": 5,
       "hit5": false,
@@ -38174,10 +38072,10 @@
       "draw": 114439,
       "top5": [
         14,
-        13,
         1,
-        8,
-        4
+        13,
+        4,
+        8
       ],
       "actual": 9,
       "hit5": false,
@@ -38244,8 +38142,8 @@
         13,
         5,
         7,
-        9,
-        4
+        3,
+        9
       ],
       "actual": 6,
       "hit5": false,
@@ -38279,7 +38177,7 @@
         9,
         15,
         6,
-        13
+        4
       ],
       "actual": 12,
       "hit5": false,
@@ -38310,10 +38208,10 @@
       "draw": 114443,
       "top5": [
         12,
-        8,
         10,
-        9,
-        6
+        8,
+        6,
+        9
       ],
       "actual": 13,
       "hit5": false,
@@ -38343,8 +38241,8 @@
     {
       "draw": 114444,
       "top5": [
-        6,
         13,
+        6,
         14,
         8,
         1
@@ -38377,11 +38275,11 @@
     {
       "draw": 114445,
       "top5": [
-        13,
         1,
+        13,
         9,
-        8,
-        4
+        4,
+        8
       ],
       "actual": 6,
       "hit5": false,
@@ -38414,8 +38312,8 @@
         9,
         6,
         13,
-        3,
-        8
+        8,
+        3
       ],
       "actual": 9,
       "hit5": true,
@@ -38480,10 +38378,10 @@
       "draw": 114448,
       "top5": [
         14,
-        6,
-        9,
         1,
-        4
+        6,
+        4,
+        10
       ],
       "actual": 13,
       "hit5": false,
@@ -38516,11 +38414,11 @@
         13,
         6,
         7,
-        5,
-        12
+        1,
+        5
       ],
       "actual": 12,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": false,
@@ -38548,10 +38446,10 @@
       "draw": 114450,
       "top5": [
         13,
-        12,
         6,
-        8,
-        10
+        12,
+        10,
+        8
       ],
       "actual": 7,
       "hit5": false,
@@ -38559,7 +38457,7 @@
         "overall": false,
         "recent24": false,
         "recent60": false,
-        "markov1": true,
+        "markov1": false,
         "lag7": false,
         "cycle8": false,
         "selfLearner": false,
@@ -38581,11 +38479,11 @@
     {
       "draw": 114451,
       "top5": [
-        13,
         10,
+        13,
         1,
-        6,
-        12
+        5,
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -38616,8 +38514,8 @@
       "draw": 114452,
       "top5": [
         13,
-        6,
         1,
+        6,
         8,
         9
       ],
@@ -38651,9 +38549,9 @@
       "top5": [
         9,
         13,
+        4,
         6,
-        7,
-        4
+        7
       ],
       "actual": 13,
       "hit5": true,
@@ -38687,7 +38585,7 @@
         5,
         7,
         6,
-        3
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -38789,7 +38687,7 @@
         7,
         1,
         8,
-        9
+        4
       ],
       "actual": 10,
       "hit5": false,
@@ -38823,7 +38721,7 @@
         13,
         10,
         8,
-        5
+        4
       ],
       "actual": 3,
       "hit5": false,
@@ -38924,8 +38822,8 @@
         9,
         13,
         6,
-        2,
-        5
+        5,
+        1
       ],
       "actual": 12,
       "hit5": false,
@@ -38956,8 +38854,8 @@
       "draw": 114462,
       "top5": [
         10,
-        6,
         13,
+        6,
         2,
         7
       ],
@@ -38993,7 +38891,7 @@
         6,
         13,
         9,
-        12
+        4
       ],
       "actual": 2,
       "hit5": false,
@@ -39058,9 +38956,9 @@
       "draw": 114465,
       "top5": [
         10,
-        6,
-        13,
         1,
+        13,
+        6,
         3
       ],
       "actual": 11,
@@ -39127,8 +39025,8 @@
       "top5": [
         6,
         2,
-        12,
         9,
+        12,
         10
       ],
       "actual": 14,
@@ -39163,7 +39061,7 @@
         12,
         6,
         1,
-        3
+        10
       ],
       "actual": 5,
       "hit5": false,
@@ -39196,8 +39094,8 @@
         6,
         14,
         1,
-        9,
-        13
+        13,
+        9
       ],
       "actual": 3,
       "hit5": false,
@@ -39228,10 +39126,10 @@
       "draw": 114470,
       "top5": [
         13,
-        6,
         1,
+        6,
         2,
-        3
+        10
       ],
       "actual": 9,
       "hit5": false,
@@ -39264,8 +39162,8 @@
         9,
         1,
         5,
-        2,
-        13
+        13,
+        2
       ],
       "actual": 2,
       "hit5": true,
@@ -39329,11 +39227,11 @@
     {
       "draw": 114473,
       "top5": [
-        6,
         4,
+        6,
         10,
-        7,
-        13
+        13,
+        7
       ],
       "actual": 9,
       "hit5": false,
@@ -39365,8 +39263,8 @@
       "top5": [
         2,
         10,
-        6,
         13,
+        6,
         9
       ],
       "actual": 4,
@@ -39400,8 +39298,8 @@
         10,
         5,
         12,
-        9,
-        13
+        13,
+        1
       ],
       "actual": 12,
       "hit5": true,
@@ -39466,8 +39364,8 @@
       "draw": 114477,
       "top5": [
         9,
-        2,
         10,
+        2,
         13,
         6
       ],
@@ -39502,8 +39400,8 @@
         9,
         6,
         2,
-        12,
-        10
+        4,
+        12
       ],
       "actual": 15,
       "hit5": false,
@@ -39636,10 +39534,10 @@
       "draw": 114482,
       "top5": [
         10,
-        6,
-        12,
         1,
-        13
+        6,
+        13,
+        5
       ],
       "actual": 6,
       "hit5": true,
@@ -39672,8 +39570,8 @@
         9,
         12,
         6,
-        3,
-        1
+        1,
+        8
       ],
       "actual": 11,
       "hit5": false,
@@ -39690,7 +39588,7 @@
         "gapHazard": false,
         "sequenceTwin": true,
         "runState": false,
-        "cycleBank": true
+        "cycleBank": false
       },
       "selfLearnerExperts": {
         "12": false,
@@ -39805,11 +39703,11 @@
     {
       "draw": 114487,
       "top5": [
-        12,
         11,
+        12,
         1,
-        6,
-        10
+        10,
+        6
       ],
       "actual": 10,
       "hit5": true,
@@ -39841,9 +39739,9 @@
       "top5": [
         4,
         6,
-        7,
         9,
-        10
+        10,
+        7
       ],
       "actual": 6,
       "hit5": true,
@@ -39910,8 +39808,8 @@
         6,
         11,
         10,
-        4,
-        13
+        13,
+        4
       ],
       "actual": 10,
       "hit5": true,
@@ -39943,8 +39841,8 @@
       "top5": [
         6,
         10,
+        4,
         15,
-        12,
         9
       ],
       "actual": 8,
@@ -40011,9 +39909,9 @@
       "top5": [
         1,
         4,
+        13,
         11,
-        6,
-        13
+        6
       ],
       "actual": 6,
       "hit5": true,
@@ -40043,11 +39941,11 @@
     {
       "draw": 114494,
       "top5": [
-        6,
         10,
+        6,
         9,
         4,
-        3
+        1
       ],
       "actual": 6,
       "hit5": true,
@@ -40113,9 +40011,9 @@
       "top5": [
         10,
         6,
-        3,
+        13,
         4,
-        13
+        1
       ],
       "actual": 6,
       "hit5": true,
@@ -40146,8 +40044,8 @@
       "draw": 114497,
       "top5": [
         6,
-        14,
         10,
+        14,
         4,
         1
       ],
@@ -40216,8 +40114,8 @@
         11,
         1,
         6,
-        12,
-        15
+        10,
+        12
       ],
       "actual": 6,
       "hit5": true,
@@ -40250,8 +40148,8 @@
         6,
         1,
         9,
-        11,
-        10
+        10,
+        11
       ],
       "actual": 10,
       "hit5": true,
@@ -40284,8 +40182,8 @@
         6,
         1,
         10,
-        14,
-        4
+        4,
+        14
       ],
       "actual": 7,
       "hit5": false,
@@ -40318,11 +40216,11 @@
         6,
         10,
         1,
-        14,
-        7
+        4,
+        13
       ],
       "actual": 7,
-      "hit5": true,
+      "hit5": false,
       "modelResults": {
         "overall": false,
         "recent24": true,
@@ -40353,7 +40251,7 @@
         1,
         10,
         7,
-        5
+        14
       ],
       "actual": 3,
       "hit5": false,
@@ -40386,8 +40284,8 @@
         6,
         1,
         10,
-        7,
-        4
+        4,
+        7
       ],
       "actual": 13,
       "hit5": false,
@@ -40417,11 +40315,11 @@
     {
       "draw": 114505,
       "top5": [
-        13,
         6,
+        13,
         7,
         1,
-        14
+        10
       ],
       "actual": 8,
       "hit5": false,
@@ -40489,7 +40387,7 @@
         10,
         12,
         11,
-        15
+        1
       ],
       "actual": 14,
       "hit5": false,
@@ -40589,8 +40487,8 @@
       "top5": [
         6,
         10,
-        3,
         1,
+        3,
         11
       ],
       "actual": 2,
@@ -40656,8 +40554,8 @@
       "draw": 114512,
       "top5": [
         6,
-        8,
         10,
+        8,
         1,
         13
       ],
@@ -40689,11 +40587,11 @@
     {
       "draw": 114513,
       "top5": [
-        14,
-        12,
-        7,
         6,
-        8
+        14,
+        8,
+        12,
+        7
       ],
       "actual": 5,
       "hit5": false,
@@ -40758,10 +40656,10 @@
       "draw": 114515,
       "top5": [
         9,
-        2,
-        6,
         1,
-        12
+        6,
+        2,
+        14
       ],
       "actual": 6,
       "hit5": true,
@@ -40778,7 +40676,7 @@
         "gapHazard": true,
         "sequenceTwin": false,
         "runState": false,
-        "cycleBank": false
+        "cycleBank": true
       },
       "selfLearnerExperts": {
         "12": false,
@@ -40793,8 +40691,8 @@
       "top5": [
         6,
         9,
-        14,
         1,
+        14,
         7
       ],
       "actual": 1,
@@ -40829,7 +40727,7 @@
         1,
         2,
         7,
-        14
+        11
       ],
       "actual": 15,
       "hit5": false,
@@ -40861,9 +40759,9 @@
       "top5": [
         6,
         7,
-        3,
         1,
-        9
+        10,
+        13
       ],
       "actual": 14,
       "hit5": false,
@@ -40897,7 +40795,7 @@
         6,
         1,
         8,
-        2
+        10
       ],
       "actual": 5,
       "hit5": false,
@@ -40918,6 +40816,108 @@
       },
       "selfLearnerExperts": {
         "12": true,
+        "24": false,
+        "48": false,
+        "96": false
+      },
+      "type": "historical_walk_forward"
+    },
+    {
+      "draw": 114520,
+      "top5": [
+        14,
+        9,
+        1,
+        6,
+        4
+      ],
+      "actual": 7,
+      "hit5": false,
+      "modelResults": {
+        "overall": false,
+        "recent24": true,
+        "recent60": false,
+        "markov1": false,
+        "lag7": false,
+        "cycle8": true,
+        "selfLearner": true,
+        "decayFrequency": true,
+        "markov2": false,
+        "gapHazard": false,
+        "sequenceTwin": false,
+        "runState": false,
+        "cycleBank": false
+      },
+      "selfLearnerExperts": {
+        "12": false,
+        "24": true,
+        "48": true,
+        "96": false
+      },
+      "type": "historical_walk_forward"
+    },
+    {
+      "draw": 114521,
+      "top5": [
+        5,
+        7,
+        10,
+        6,
+        14
+      ],
+      "actual": 7,
+      "hit5": true,
+      "modelResults": {
+        "overall": false,
+        "recent24": true,
+        "recent60": true,
+        "markov1": false,
+        "lag7": false,
+        "cycle8": true,
+        "selfLearner": true,
+        "decayFrequency": true,
+        "markov2": false,
+        "gapHazard": false,
+        "sequenceTwin": true,
+        "runState": false,
+        "cycleBank": true
+      },
+      "selfLearnerExperts": {
+        "12": true,
+        "24": true,
+        "48": true,
+        "96": true
+      },
+      "type": "historical_walk_forward"
+    },
+    {
+      "draw": 114522,
+      "top5": [
+        6,
+        7,
+        3,
+        5,
+        10
+      ],
+      "actual": 4,
+      "hit5": false,
+      "modelResults": {
+        "overall": true,
+        "recent24": false,
+        "recent60": false,
+        "markov1": false,
+        "lag7": true,
+        "cycle8": true,
+        "selfLearner": false,
+        "decayFrequency": false,
+        "markov2": true,
+        "gapHazard": true,
+        "sequenceTwin": false,
+        "runState": false,
+        "cycleBank": true
+      },
+      "selfLearnerExperts": {
+        "12": false,
         "24": false,
         "48": false,
         "96": false
@@ -75425,37 +75425,67 @@
       "type": "automated_future_test",
       "predictedAt": "2026-12-19T23:28:56.735548+00:00",
       "scoredAt": "2026-12-20T02:10:39.693487+00:00"
+    },
+    {
+      "draw": 114520,
+      "top5": [
+        14,
+        9,
+        6,
+        1,
+        10
+      ],
+      "actual": 7,
+      "hit5": false,
+      "modelResults": {
+        "overall": false,
+        "recent24": true,
+        "recent60": false,
+        "markov1": false,
+        "lag7": false,
+        "cycle8": true,
+        "selfLearner": true,
+        "decayFrequency": true,
+        "markov2": false,
+        "gapHazard": false,
+        "sequenceTwin": false,
+        "runState": false,
+        "cycleBank": false
+      },
+      "type": "automated_future_test",
+      "predictedAt": "2026-12-20T02:10:39.718496+00:00",
+      "scoredAt": "2026-12-20T08:03:06.402803+00:00"
     }
   ],
   "weights": {
-    "overall": 1.212995976461042,
-    "recent24": 1.6768831972762273,
-    "recent60": 0.8774369266151777,
-    "markov1": 1.08887545793945,
-    "lag7": 0.41214292712846573,
-    "cycle8": 2.8767926970472466,
-    "selfLearner": 0.3699701624920649,
-    "decayFrequency": 0.7070556642398854,
-    "markov2": 0.7876526829615316,
-    "gapHazard": 0.09093095211839962,
-    "sequenceTwin": 1.08887545793945,
-    "runState": 0.459122949909949,
-    "cycleBank": 1.351264947871111
+    "overall": 3.041608688177928,
+    "recent24": 1.4286810480621772,
+    "recent60": 0.6710690776974217,
+    "markov1": 0.6710690776974242,
+    "lag7": 0.315209407762839,
+    "cycle8": 2.4509871720051803,
+    "selfLearner": 0.28295542185222317,
+    "decayFrequency": 0.6024015441655939,
+    "markov2": 0.6024015441655942,
+    "gapHazard": 0.08630289418279838,
+    "sequenceTwin": 0.7475639984712235,
+    "runState": 0.6710690776974244,
+    "cycleBank": 1.4286810480621734
   },
   "modelScorecard": {
     "overall": {
       "name": "Overall frequency",
       "evaluated": 540,
-      "successes": 193,
-      "misses": 347,
-      "accuracy": 0.3574074074074074
+      "successes": 204,
+      "misses": 336,
+      "accuracy": 0.37777777777777777
     },
     "recent24": {
       "name": "Recent 24",
       "evaluated": 540,
-      "successes": 196,
-      "misses": 344,
-      "accuracy": 0.362962962962963
+      "successes": 197,
+      "misses": 343,
+      "accuracy": 0.3648148148148148
     },
     "recent60": {
       "name": "Recent 60",
@@ -75467,9 +75497,9 @@
     "markov1": {
       "name": "Markov 1",
       "evaluated": 540,
-      "successes": 192,
-      "misses": 348,
-      "accuracy": 0.35555555555555557
+      "successes": 190,
+      "misses": 350,
+      "accuracy": 0.35185185185185186
     },
     "lag7": {
       "name": "Lag 7",
@@ -75481,9 +75511,9 @@
     "cycle8": {
       "name": "Cycle 8",
       "evaluated": 540,
-      "successes": 201,
-      "misses": 339,
-      "accuracy": 0.37222222222222223
+      "successes": 202,
+      "misses": 338,
+      "accuracy": 0.37407407407407406
     },
     "selfLearner": {
       "name": "Self-learning horizon model",
@@ -75495,9 +75525,9 @@
     "decayFrequency": {
       "name": "Exponentially decayed frequency",
       "evaluated": 540,
-      "successes": 188,
-      "misses": 352,
-      "accuracy": 0.34814814814814815
+      "successes": 189,
+      "misses": 351,
+      "accuracy": 0.35
     },
     "markov2": {
       "name": "Second-order Markov",
@@ -75509,39 +75539,39 @@
     "gapHazard": {
       "name": "Gap and return hazard",
       "evaluated": 540,
-      "successes": 169,
-      "misses": 371,
-      "accuracy": 0.31296296296296294
+      "successes": 171,
+      "misses": 369,
+      "accuracy": 0.31666666666666665
     },
     "sequenceTwin": {
       "name": "Historical sequence twin",
       "evaluated": 540,
-      "successes": 192,
-      "misses": 348,
-      "accuracy": 0.35555555555555557
+      "successes": 191,
+      "misses": 349,
+      "accuracy": 0.3537037037037037
     },
     "runState": {
       "name": "Run-state transition model",
       "evaluated": 540,
-      "successes": 184,
-      "misses": 356,
-      "accuracy": 0.34074074074074073
+      "successes": 190,
+      "misses": 350,
+      "accuracy": 0.35185185185185186
     },
     "cycleBank": {
       "name": "Multi-period cycle bank",
       "evaluated": 540,
-      "successes": 194,
-      "misses": 346,
-      "accuracy": 0.3592592592592593
+      "successes": 197,
+      "misses": 343,
+      "accuracy": 0.3648148148148148
     }
   },
   "selfLearner": {
     "name": "Self-learning horizon model",
     "expertWeights": {
-      "12": 0.5069006461606189,
-      "24": 1.6064475398993336,
-      "48": 0.9433259069700225,
-      "96": 0.9433259069700249
+      "12": 0.44904223469839366,
+      "24": 1.5551240024213633,
+      "48": 0.9979168814401215,
+      "96": 0.9979168814401215
     },
     "horizons": [
       12,
@@ -75551,13 +75581,13 @@
     ]
   },
   "pending": {
-    "draw": 114520,
+    "draw": 114523,
     "top5": [
+      7,
+      10,
       14,
-      9,
       6,
-      1,
-      10
+      12
     ],
     "modelTop5": {
       "overall": [
@@ -75568,130 +75598,130 @@
         13
       ],
       "recent24": [
-        6,
         7,
         14,
-        1,
-        2
+        2,
+        5,
+        6
       ],
       "recent60": [
         6,
+        7,
         14,
         1,
-        9,
-        2
+        9
       ],
       "markov1": [
-        14,
-        1,
-        4,
-        9,
-        10
+        10,
+        7,
+        12,
+        13,
+        14
       ],
       "lag7": [
-        5,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "cycle8": [
-        4,
+        12,
+        15,
+        9,
         10,
-        1,
-        7,
-        6
+        14
       ],
       "selfLearner": [
+        7,
         6,
         14,
         9,
-        7,
-        1
+        5
       ],
       "decayFrequency": [
         6,
+        7,
         14,
         9,
-        1,
-        7
+        1
       ],
       "markov2": [
-        9,
-        3,
-        14,
+        5,
+        10,
         1,
-        2
+        2,
+        3
       ],
       "gapHazard": [
-        4,
         11,
         10,
         13,
-        8
+        8,
+        3
       ],
       "sequenceTwin": [
+        7,
         14,
         6,
         5,
-        9,
-        1
-      ],
-      "runState": [
-        1,
-        11,
-        4,
-        13,
         9
       ],
-      "cycleBank": [
+      "runState": [
         10,
+        7,
+        12,
         13,
+        11
+      ],
+      "cycleBank": [
+        14,
+        10,
         4,
-        6,
-        1
+        1,
+        7
       ]
     },
     "selfLearnerExpertTop5": {
       "12": [
-        2,
-        5,
-        9,
-        14,
-        1
-      ],
-      "24": [
-        6,
         7,
+        5,
         14,
         1,
-        2
+        4
+      ],
+      "24": [
+        7,
+        14,
+        2,
+        5,
+        6
       ],
       "48": [
         6,
+        7,
         14,
         1,
-        7,
         9
       ],
       "96": [
         6,
         9,
+        7,
         1,
-        2,
-        10
+        2
       ]
     },
-    "createdAt": "2026-12-20T02:10:39.718496+00:00",
+    "createdAt": "2026-12-20T08:03:06.437458+00:00",
     "feedControlled": true,
     "experiment": "six additional independent walk-forward models"
   },
   "warmup": 60,
-  "latestDraw": 114519,
+  "latestDraw": 114522,
   "seedCount": 600,
   "feed": "isolated experiment reading verified v0 state",
   "source": "v0/cloud_state.json",
-  "updatedAt": "2026-12-20T02:10:39.719396+00:00",
+  "updatedAt": "2026-12-20T08:03:06.438609+00:00",
   "modelNames": {
     "overall": "Overall frequency",
     "recent24": "Recent 24",
@@ -75710,17 +75740,17 @@
   "integrity": {
     "duplicateScoringRemoved": true,
     "historicalAndLiveSeparated": true,
-    "uniqueLiveDraws": 1150
+    "uniqueLiveDraws": 1151
   },
   "stats": {
     "evaluated": 540,
-    "successes": 188,
-    "misses": 352,
-    "accuracy": 0.34814814814814815,
-    "liveEvaluated": 1150,
+    "successes": 189,
+    "misses": 351,
+    "accuracy": 0.35,
+    "liveEvaluated": 1151,
     "liveSuccesses": 369,
-    "liveMisses": 781,
-    "liveAccuracy": 0.3208695652173913,
+    "liveMisses": 782,
+    "liveAccuracy": 0.3205907906168549,
     "randomTop5Baseline": 0.3333333333333333
   }
 }
