@@ -65146,16 +65146,16 @@
         2
       ]
     },
-    "createdAt": "2026-12-25T01:37:51.018062+00:00",
+    "createdAt": "2026-12-25T02:36:52.796624+00:00",
     "feedControlled": true,
     "diversityControl": true
   },
   "warmup": 60,
   "latestDraw": 115445,
   "seedCount": 600,
-  "feed": "cash-pop.com rendered GitHub feed",
+  "feed": "https://cash-pop.com/michigan/winning-numbers direct IDs",
   "source": "https://cash-pop.com/michigan/winning-numbers",
-  "updatedAt": "2026-12-25T01:37:51.018267+00:00",
+  "updatedAt": "2026-12-25T02:36:52.796776+00:00",
   "modelNames": {
     "overall": "Overall frequency",
     "recent24": "Recent 24",
@@ -65174,5 +65174,26 @@
     "liveMisses": 1448,
     "liveAccuracy": 0.3277623026926648,
     "randomTop5Baseline": 0.3333333333333333
+  },
+  "feedDiagnostics": {
+    "official": {
+      "status": "online_no_cash_pop_payload",
+      "payloads": 2
+    },
+    "fallbacks": [
+      {
+        "source": "https://michiganlotterynumbers.com/cash-pop/numbers",
+        "status": "unparsed"
+      },
+      {
+        "source": "https://cash-pop.com/michigan/winning-numbers",
+        "status": "online",
+        "latestDraw": 115445
+      }
+    ],
+    "selectedSource": "https://cash-pop.com/michigan/winning-numbers direct IDs",
+    "selectedLatestDraw": 115445,
+    "oldLatestDraw": 115445,
+    "polledAt": "2026-12-25T02:36:52.760636+00:00"
   }
 }
